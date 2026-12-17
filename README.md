@@ -119,7 +119,21 @@ This documentation suite is organized into 11 technical modules:
 
 ---
 
-## 6. Build & Flash Instructions
+## 6. Hardware Bench Prototype
+
+| Handheld ESP32 + MPU-6050 + ST7789 (`ZUPT` Active) | Handheld Breadboard + UPS Battery Pack (`PAUSED`) |
+| :---: | :---: |
+| <img src="images/20261130_052008.jpg.jpeg" alt="ESP32 MPU-6050 ST7789 ZUPT screen" width="420"/> | <img src="images/20261130_051514.jpg.jpeg" alt="ESP32 standalone node with battery UPS" width="420"/> |
+| *Live `NAV-2D` map (`X: +3.830 m, Y: +1.164 m, Z: +0.000 m, D: 5.146 m`, `25 FPS`) with green `ZUPT` lock* | *Untethered breadboard build with `HW-465ABC` UPS supply, `SW1` button (`GPIO 26`), and `200.0 Hz` IMU timing* |
+
+| STM32F446RE Nucleo + HC-05 Receiver Bridge | Breadboard Power & Sensor Assembly View |
+| :---: | :---: |
+| <img src="images/20261130_051901.jpg.jpeg" alt="STM32F446RE Nucleo with HC-05 module" width="420"/> | <img src="images/20261130_051519.jpg.jpeg" alt="MPU-6050 and UPS module wiring close-up" width="420"/> |
+| *STM32 Nucleo-64 (`MB1136`) wired to HC-05 (`UART4` `PA0/PA1` @ `38400` baud) for `20 Hz` wireless logging* | *GY-521 MPU-6050 (`GPIO 21/22`), ST7789 (`SPI3` `20 MHz`), and battery UPS board* |
+
+---
+
+## 7. Build & Flash Instructions
 
 ### A. ESP32 Handheld Node (`ardiuno/esp32_nav_standalone/`)
 1. Open [esp32_nav_standalone.ino](ardiuno/esp32_nav_standalone/esp32_nav_standalone.ino) in **Arduino IDE** (with `arduino-esp32` v3.x) or compile via `arduino-cli`:
@@ -136,6 +150,6 @@ This documentation suite is organized into 11 technical modules:
 
 ---
 
-## 7. Reports & License
+## 8. Reports & License
 * Academic Mini Project deliverables: [Mini Project Report (PDF)](docs/Jayant_Chopra_24UEC114_Mini_Project_Report.pdf) · [Presentation (PPTX)](docs/Jayant_Chopra_24UEC114_Mini_Project_Presentation.pptx).
 * Released under the [MIT License](LICENSE).
