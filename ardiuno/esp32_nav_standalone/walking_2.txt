@@ -1,0 +1,2337 @@
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:0 Pkts:0 CRC_Err:0 Ver_Err:0 HW_Err:0
+
+=======================================================
+   STM32F446RE Wireless HC-05 Debug & Analysis Bridge  
+   HC-05 UART4 (PA0 TX / PA1 RX) @ 38400 bps (52B v2)  
+   PC Console USART2 (PA2/PA3) @ 115200 bps            
+   Keys: 't'=Tare 'e'=Pause 'p'=Page 'r'=Reset 'c'=CSV 
+=======================================================
+[INFO] Listening for 52-byte v2 frames from ESP32...
+
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:0 Pkts:0 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:0 Pkts:0 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:0 Pkts:0 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:0 Pkts:0 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:0 Pkts:0 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:0 Pkts:0 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:0 Pkts:0 CRC_Err:0 Ver_Err:0 HW_Err:0
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 2.0 Hz | Bytes: 104 | Pkts: 2 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 1 | State: [CALIB] | IMU: 0.0 Hz | dt: 0 us [0..0]
+[CAL/UI] 1g-Norm: 0 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.00 deg | Pitch: +0.00 deg | Yaw: +0.00 deg
+[LIN-A]  X: +0.000 m/s^2 | Y: +0.000 m/s^2 | Z: +0.000 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 1144 | Pkts: 22 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 21 | State: [CALIB] | IMU: 0.0 Hz | dt: 0 us [0..0]
+[CAL/UI] 1g-Norm: 0 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.00 deg | Pitch: +0.00 deg | Yaw: +0.00 deg
+[LIN-A]  X: +0.000 m/s^2 | Y: +0.000 m/s^2 | Z: +0.000 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 2184 | Pkts: 42 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 41 | State: [CALIB] | IMU: 0.0 Hz | dt: 0 us [0..0]
+[CAL/UI] 1g-Norm: 0 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.00 deg | Pitch: +0.00 deg | Yaw: +0.00 deg
+[LIN-A]  X: +0.000 m/s^2 | Y: +0.000 m/s^2 | Z: +0.000 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 3224 | Pkts: 62 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 61 | State: [CALIB] | IMU: 0.0 Hz | dt: 0 us [0..0]
+[CAL/UI] 1g-Norm: 0 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.00 deg | Pitch: +0.00 deg | Yaw: +0.00 deg
+[LIN-A]  X: +0.000 m/s^2 | Y: +0.000 m/s^2 | Z: +0.000 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 4264 | Pkts: 82 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 81 | State: [CALIB] | IMU: 0.0 Hz | dt: 0 us [0..0]
+[CAL/UI] 1g-Norm: 0 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.00 deg | Pitch: +0.00 deg | Yaw: +0.00 deg
+[LIN-A]  X: +0.000 m/s^2 | Y: +0.000 m/s^2 | Z: +0.000 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 5304 | Pkts: 102 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 101 | State: [CALIB] | IMU: 0.0 Hz | dt: 0 us [0..0]
+[CAL/UI] 1g-Norm: 0 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.00 deg | Pitch: +0.00 deg | Yaw: +0.00 deg
+[LIN-A]  X: +0.000 m/s^2 | Y: +0.000 m/s^2 | Z: +0.000 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 6344 | Pkts: 122 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 121 | State: [CALIB] | IMU: 0.0 Hz | dt: 0 us [0..0]
+[CAL/UI] 1g-Norm: 0 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.00 deg | Pitch: +0.00 deg | Yaw: +0.00 deg
+[LIN-A]  X: +0.000 m/s^2 | Y: +0.000 m/s^2 | Z: +0.000 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 7384 | Pkts: 142 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 141 | State: [CALIB] | IMU: 0.0 Hz | dt: 0 us [0..0]
+[CAL/UI] 1g-Norm: 0 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.00 deg | Pitch: +0.00 deg | Yaw: +0.00 deg
+[LIN-A]  X: +0.000 m/s^2 | Y: +0.000 m/s^2 | Z: +0.000 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 19.0 Hz | Bytes: 8407 | Pkts: 161 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 2 B
+[ESP32]  Seq: 160 | State: [CALIB] | IMU: 0.0 Hz | dt: 0 us [0..0]
+[CAL/UI] 1g-Norm: 0 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.00 deg | Pitch: +0.00 deg | Yaw: +0.00 deg
+[LIN-A]  X: +0.000 m/s^2 | Y: +0.000 m/s^2 | Z: +0.000 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 21.0 Hz | Bytes: 9464 | Pkts: 182 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 181 | State: [ZUPT] | IMU: 200.0 Hz | dt: 10000 us [4885..10000]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 28 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.43 deg | Pitch: -7.73 deg | Yaw: -0.01 deg
+[LIN-A]  X: -0.004 m/s^2 | Y: +0.011 m/s^2 | Z: +0.042 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 10504 | Pkts: 202 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 201 | State: [ZUPT] | IMU: 195.6 Hz | dt: 5000 us [4885..15058]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 29 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.49 deg | Pitch: -7.72 deg | Yaw: -0.05 deg
+[LIN-A]  X: +0.015 m/s^2 | Y: +0.001 m/s^2 | Z: +0.011 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 11544 | Pkts: 222 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 221 | State: [ZUPT] | IMU: 198.0 Hz | dt: 5000 us [4885..15058]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 30 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.51 deg | Pitch: -7.67 deg | Yaw: -0.10 deg
+[LIN-A]  X: -0.024 m/s^2 | Y: -0.003 m/s^2 | Z: +0.015 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 12584 | Pkts: 242 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 241 | State: [ZUPT] | IMU: 198.0 Hz | dt: 4997 us [4885..15058]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 34 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.52 deg | Pitch: -7.75 deg | Yaw: -0.14 deg
+[LIN-A]  X: +0.013 m/s^2 | Y: -0.019 m/s^2 | Z: -0.004 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 13624 | Pkts: 262 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 5 | State: [ZUPT] | IMU: 197.0 Hz | dt: 5000 us [4885..15058]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 37 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.47 deg | Pitch: -7.66 deg | Yaw: -0.24 deg
+[LIN-A]  X: -0.002 m/s^2 | Y: +0.004 m/s^2 | Z: +0.011 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 14664 | Pkts: 282 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 25 | State: [ZUPT] | IMU: 192.0 Hz | dt: 5000 us [4885..15058]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 42 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.47 deg | Pitch: -7.72 deg | Yaw: -0.25 deg
+[LIN-A]  X: -0.003 m/s^2 | Y: -0.003 m/s^2 | Z: +0.041 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 15704 | Pkts: 302 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 45 | State: [ZUPT] | IMU: 198.0 Hz | dt: 5000 us [4885..15058]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 44 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.52 deg | Pitch: -7.69 deg | Yaw: -0.27 deg
+[LIN-A]  X: +0.001 m/s^2 | Y: +0.015 m/s^2 | Z: -0.003 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 16744 | Pkts: 322 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 65 | State: [ZUPT] | IMU: 193.0 Hz | dt: 5000 us [4885..15065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 48 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.47 deg | Pitch: -7.58 deg | Yaw: -0.28 deg
+[LIN-A]  X: -0.012 m/s^2 | Y: -0.003 m/s^2 | Z: -0.012 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 17784 | Pkts: 342 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 85 | State: [ZUPT] | IMU: 194.0 Hz | dt: 5000 us [4885..15065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 54 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.47 deg | Pitch: -7.82 deg | Yaw: -0.28 deg
+[LIN-A]  X: -0.002 m/s^2 | Y: +0.013 m/s^2 | Z: +0.028 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 18824 | Pkts: 362 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 105 | State: [ZUPT] | IMU: 196.0 Hz | dt: 5000 us [4885..15065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 55 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.41 deg | Pitch: -7.77 deg | Yaw: -0.34 deg
+[LIN-A]  X: -0.014 m/s^2 | Y: -0.005 m/s^2 | Z: -0.006 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 19864 | Pkts: 382 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 125 | State: [ZUPT] | IMU: 196.0 Hz | dt: 5000 us [4885..15065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 62 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.51 deg | Pitch: -7.73 deg | Yaw: -0.39 deg
+[LIN-A]  X: +0.037 m/s^2 | Y: +0.001 m/s^2 | Z: +0.025 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 20904 | Pkts: 402 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 145 | State: [ZUPT] | IMU: 193.0 Hz | dt: 5000 us [4885..15065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 67 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.38 deg | Pitch: -7.78 deg | Yaw: -0.40 deg
+[LIN-A]  X: +0.023 m/s^2 | Y: +0.008 m/s^2 | Z: +0.037 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 19.0 Hz | Bytes: 21929 | Pkts: 421 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 2 B
+[ESP32]  Seq: 164 | State: [ZUPT] | IMU: 199.0 Hz | dt: 5000 us [4885..15065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 67 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.41 deg | Pitch: -7.66 deg | Yaw: -0.40 deg
+[LIN-A]  X: -0.006 m/s^2 | Y: +0.019 m/s^2 | Z: +0.022 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 21.0 Hz | Bytes: 22984 | Pkts: 442 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 185 | State: [ZUPT] | IMU: 195.0 Hz | dt: 5000 us [4885..15065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 72 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.48 deg | Pitch: -7.72 deg | Yaw: -0.39 deg
+[LIN-A]  X: +0.002 m/s^2 | Y: +0.002 m/s^2 | Z: +0.027 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 24024 | Pkts: 462 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 205 | State: [ZUPT] | IMU: 197.0 Hz | dt: 5001 us [4885..15065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 73 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.44 deg | Pitch: -7.69 deg | Yaw: -0.45 deg
+[LIN-A]  X: +0.004 m/s^2 | Y: +0.008 m/s^2 | Z: -0.023 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 25064 | Pkts: 482 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 225 | State: [ZUPT] | IMU: 195.0 Hz | dt: 5000 us [4885..15065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 78 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.42 deg | Pitch: -7.79 deg | Yaw: -0.48 deg
+[LIN-A]  X: -0.004 m/s^2 | Y: -0.014 m/s^2 | Z: -0.013 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 26104 | Pkts: 502 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 245 | State: [ZUPT] | IMU: 193.0 Hz | dt: 5000 us [4885..16065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 86 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.46 deg | Pitch: -7.74 deg | Yaw: -0.48 deg
+[LIN-A]  X: +0.007 m/s^2 | Y: +0.001 m/s^2 | Z: -0.024 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 27144 | Pkts: 522 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 9 | State: [ZUPT] | IMU: 192.8 Hz | dt: 5001 us [4885..16065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 89 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.52 deg | Pitch: -7.75 deg | Yaw: -0.50 deg
+[LIN-A]  X: +0.013 m/s^2 | Y: -0.015 m/s^2 | Z: -0.019 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 28184 | Pkts: 542 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 29 | State: [ZUPT] | IMU: 194.1 Hz | dt: 5000 us [4885..16065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 94 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.45 deg | Pitch: -7.67 deg | Yaw: -0.51 deg
+[LIN-A]  X: -0.001 m/s^2 | Y: +0.002 m/s^2 | Z: -0.022 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 29224 | Pkts: 562 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 49 | State: [ZUPT] | IMU: 196.0 Hz | dt: 4999 us [4885..16065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 98 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.43 deg | Pitch: -7.71 deg | Yaw: -0.51 deg
+[LIN-A]  X: -0.006 m/s^2 | Y: -0.029 m/s^2 | Z: -0.028 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 30264 | Pkts: 582 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 69 | State: [ZUPT] | IMU: 196.0 Hz | dt: 4998 us [4885..16065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 101 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.51 deg | Pitch: -7.76 deg | Yaw: -0.52 deg
+[LIN-A]  X: +0.007 m/s^2 | Y: -0.005 m/s^2 | Z: -0.017 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 31304 | Pkts: 602 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 89 | State: [ZUPT] | IMU: 193.0 Hz | dt: 4997 us [4885..16065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 105 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.45 deg | Pitch: -7.75 deg | Yaw: -0.54 deg
+[LIN-A]  X: -0.010 m/s^2 | Y: -0.034 m/s^2 | Z: -0.002 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 32344 | Pkts: 622 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 109 | State: [ZUPT] | IMU: 193.0 Hz | dt: 5000 us [4885..16065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 111 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.49 deg | Pitch: -7.72 deg | Yaw: -0.55 deg
+[LIN-A]  X: -0.006 m/s^2 | Y: -0.015 m/s^2 | Z: +0.034 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 33384 | Pkts: 642 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 129 | State: [ZUPT] | IMU: 199.0 Hz | dt: 4999 us [4885..16065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 113 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.51 deg | Pitch: -8.12 deg | Yaw: -0.59 deg
+[LIN-A]  X: +0.010 m/s^2 | Y: +0.017 m/s^2 | Z: +0.036 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 34424 | Pkts: 662 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 149 | State: [ZUPT|SW1] | IMU: 196.0 Hz | dt: 4997 us [4885..16065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 115 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.56 deg | Pitch: -8.59 deg | Yaw: -0.59 deg
+[LIN-A]  X: -0.025 m/s^2 | Y: -0.015 m/s^2 | Z: +0.032 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 19.0 Hz | Bytes: 35442 | Pkts: 681 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 2 B
+[ESP32]  Seq: 168 | State: [ZUPT|SW1] | IMU: 200.0 Hz | dt: 5000 us [4885..16065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 115 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.60 deg | Pitch: -8.68 deg | Yaw: -0.59 deg
+[LIN-A]  X: -0.024 m/s^2 | Y: -0.008 m/s^2 | Z: +0.020 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 21.0 Hz | Bytes: 36504 | Pkts: 702 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 189 | State: [PAUSED] | IMU: 195.0 Hz | dt: 5000 us [4885..16065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 120 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.56 deg | Pitch: -7.81 deg | Yaw: -0.62 deg
+[LIN-A]  X: +0.000 m/s^2 | Y: -0.009 m/s^2 | Z: +0.033 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 37544 | Pkts: 722 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 209 | State: [PAUSED] | IMU: 190.0 Hz | dt: 5000 us [4885..16065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 127 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.38 deg | Pitch: -7.78 deg | Yaw: -0.64 deg
+[LIN-A]  X: +0.001 m/s^2 | Y: +0.007 m/s^2 | Z: +0.022 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 38584 | Pkts: 742 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 229 | State: [PAUSED] | IMU: 194.0 Hz | dt: 4999 us [4885..16065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 132 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.50 deg | Pitch: -7.74 deg | Yaw: -0.65 deg
+[LIN-A]  X: -0.016 m/s^2 | Y: -0.010 m/s^2 | Z: -0.024 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 39624 | Pkts: 762 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 249 | State: [PAUSED] | IMU: 196.0 Hz | dt: 5000 us [4885..16065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 135 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.50 deg | Pitch: -7.90 deg | Yaw: -0.66 deg
+[LIN-A]  X: +0.015 m/s^2 | Y: -0.011 m/s^2 | Z: +0.003 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 40664 | Pkts: 782 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 13 | State: [PAUSED] | IMU: 190.0 Hz | dt: 5000 us [4885..16065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 145 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.47 deg | Pitch: -7.77 deg | Yaw: -0.69 deg
+[LIN-A]  X: -0.018 m/s^2 | Y: +0.017 m/s^2 | Z: +0.011 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 41704 | Pkts: 802 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 33 | State: [PAUSED] | IMU: 191.0 Hz | dt: 5000 us [4885..16065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 150 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.47 deg | Pitch: -7.83 deg | Yaw: -0.71 deg
+[LIN-A]  X: -0.009 m/s^2 | Y: -0.006 m/s^2 | Z: +0.018 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 42744 | Pkts: 822 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 53 | State: [PAUSED] | IMU: 196.0 Hz | dt: 5000 us [4885..16065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 153 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.50 deg | Pitch: -7.81 deg | Yaw: -0.72 deg
+[LIN-A]  X: -0.013 m/s^2 | Y: +0.006 m/s^2 | Z: -0.018 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 43784 | Pkts: 842 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 73 | State: [PAUSED] | IMU: 193.0 Hz | dt: 5000 us [4885..16065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 162 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.41 deg | Pitch: -7.72 deg | Yaw: -0.73 deg
+[LIN-A]  X: +0.063 m/s^2 | Y: +0.095 m/s^2 | Z: -0.043 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 44824 | Pkts: 862 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 93 | State: [PAUSED] | IMU: 188.0 Hz | dt: 5001 us [4885..16065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 169 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.30 deg | Pitch: -7.63 deg | Yaw: -0.72 deg
+[LIN-A]  X: -0.160 m/s^2 | Y: -0.213 m/s^2 | Z: -0.020 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 45864 | Pkts: 882 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 113 | State: [PAUSED] | IMU: 192.0 Hz | dt: 4999 us [4885..16065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 175 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.03 deg | Pitch: -7.57 deg | Yaw: -0.89 deg
+[LIN-A]  X: +0.031 m/s^2 | Y: -0.036 m/s^2 | Z: -0.067 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 46904 | Pkts: 902 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 133 | State: [PAUSED] | IMU: 191.0 Hz | dt: 4999 us [4885..16065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 182 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.98 deg | Pitch: -8.57 deg | Yaw: -0.24 deg
+[LIN-A]  X: +0.032 m/s^2 | Y: +0.124 m/s^2 | Z: +0.000 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 16.0 Hz | Bytes: 47736 | Pkts: 918 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 149 | State: [PAUSED] | IMU: 195.0 Hz | dt: 5001 us [4885..16065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 185 | ST7789 UI: 25 FPS
+[ATT]    Roll: -2.03 deg | Pitch: -9.08 deg | Yaw: -1.68 deg
+[LIN-A]  X: -0.348 m/s^2 | Y: -0.118 m/s^2 | Z: +0.017 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 0.0 Hz | Bytes: 47736 | Pkts: 918 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 149 | State: [PAUSED] | IMU: 195.0 Hz | dt: 5001 us [4885..16065]
+[CAL/UI] 1g-Norm: 14683 LSB | I2C Err: 185 | ST7789 UI: 25 FPS
+[ATT]    Roll: -2.03 deg | Pitch: -9.08 deg | Yaw: -1.68 deg
+[LIN-A]  X: -0.348 m/s^2 | Y: -0.118 m/s^2 | Z: +0.017 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:47736 Pkts:918 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:47736 Pkts:918 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:47736 Pkts:918 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:47736 Pkts:918 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:47736 Pkts:918 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:47736 Pkts:918 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:47736 Pkts:918 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:47736 Pkts:918 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:47736 Pkts:918 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:47736 Pkts:918 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:47736 Pkts:918 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:47736 Pkts:918 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:47736 Pkts:918 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:47736 Pkts:918 CRC_Err:0 Ver_Err:0 HW_Err:0
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 5.0 Hz | Bytes: 48025 | Pkts: 923 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 1 B
+[ESP32]  Seq: 4 | State: [CALIB] | IMU: 0.0 Hz | dt: 0 us [0..0]
+[CAL/UI] 1g-Norm: 0 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.00 deg | Pitch: +0.00 deg | Yaw: +0.00 deg
+[LIN-A]  X: +0.000 m/s^2 | Y: +0.000 m/s^2 | Z: +0.000 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 49065 | Pkts: 943 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 2 B
+[ESP32]  Seq: 24 | State: [CALIB] | IMU: 0.0 Hz | dt: 0 us [0..0]
+[CAL/UI] 1g-Norm: 0 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.00 deg | Pitch: +0.00 deg | Yaw: +0.00 deg
+[LIN-A]  X: +0.000 m/s^2 | Y: +0.000 m/s^2 | Z: +0.000 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 50105 | Pkts: 963 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 2 B
+[ESP32]  Seq: 44 | State: [CALIB] | IMU: 0.0 Hz | dt: 0 us [0..0]
+[CAL/UI] 1g-Norm: 0 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.00 deg | Pitch: +0.00 deg | Yaw: +0.00 deg
+[LIN-A]  X: +0.000 m/s^2 | Y: +0.000 m/s^2 | Z: +0.000 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 51145 | Pkts: 983 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 2 B
+[ESP32]  Seq: 64 | State: [CALIB] | IMU: 0.0 Hz | dt: 0 us [0..0]
+[CAL/UI] 1g-Norm: 0 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.00 deg | Pitch: +0.00 deg | Yaw: +0.00 deg
+[LIN-A]  X: +0.000 m/s^2 | Y: +0.000 m/s^2 | Z: +0.000 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 52156 | Pkts: 1003 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 84 | State: [CALIB] | IMU: 0.0 Hz | dt: 0 us [0..0]
+[CAL/UI] 1g-Norm: 0 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.00 deg | Pitch: +0.00 deg | Yaw: +0.00 deg
+[LIN-A]  X: +0.000 m/s^2 | Y: +0.000 m/s^2 | Z: +0.000 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 53225 | Pkts: 1023 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 2 B
+[ESP32]  Seq: 104 | State: [CALIB] | IMU: 0.0 Hz | dt: 0 us [0..0]
+[CAL/UI] 1g-Norm: 0 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.00 deg | Pitch: +0.00 deg | Yaw: +0.00 deg
+[LIN-A]  X: +0.000 m/s^2 | Y: +0.000 m/s^2 | Z: +0.000 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 54265 | Pkts: 1043 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 2 B
+[ESP32]  Seq: 124 | State: [CALIB] | IMU: 0.0 Hz | dt: 0 us [0..0]
+[CAL/UI] 1g-Norm: 0 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.00 deg | Pitch: +0.00 deg | Yaw: +0.00 deg
+[LIN-A]  X: +0.000 m/s^2 | Y: +0.000 m/s^2 | Z: +0.000 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 3.0 Hz | Bytes: 54392 | Pkts: 1046 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 127 | State: [CALIB] | IMU: 0.0 Hz | dt: 0 us [0..0]
+[CAL/UI] 1g-Norm: 0 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.00 deg | Pitch: +0.00 deg | Yaw: +0.00 deg
+[LIN-A]  X: +0.000 m/s^2 | Y: +0.000 m/s^2 | Z: +0.000 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 0.0 Hz | Bytes: 54392 | Pkts: 1046 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 127 | State: [CALIB] | IMU: 0.0 Hz | dt: 0 us [0..0]
+[CAL/UI] 1g-Norm: 0 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.00 deg | Pitch: +0.00 deg | Yaw: +0.00 deg
+[LIN-A]  X: +0.000 m/s^2 | Y: +0.000 m/s^2 | Z: +0.000 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:54392 Pkts:1046 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:54392 Pkts:1046 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:54392 Pkts:1046 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:54392 Pkts:1046 CRC_Err:0 Ver_Err:0 HW_Err:0
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 11.0 Hz | Bytes: 54964 | Pkts: 1057 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 10 | State: [CALIB] | IMU: 0.0 Hz | dt: 0 us [0..0]
+[CAL/UI] 1g-Norm: 0 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.00 deg | Pitch: +0.00 deg | Yaw: +0.00 deg
+[LIN-A]  X: +0.000 m/s^2 | Y: +0.000 m/s^2 | Z: +0.000 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 56004 | Pkts: 1077 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 30 | State: [CALIB] | IMU: 0.0 Hz | dt: 0 us [0..0]
+[CAL/UI] 1g-Norm: 0 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.00 deg | Pitch: +0.00 deg | Yaw: +0.00 deg
+[LIN-A]  X: +0.000 m/s^2 | Y: +0.000 m/s^2 | Z: +0.000 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 57044 | Pkts: 1097 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 50 | State: [ZUPT] | IMU: 200.0 Hz | dt: 5000 us [4863..15073]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 13 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.45 deg | Pitch: -7.63 deg | Yaw: -0.01 deg
+[LIN-A]  X: -0.003 m/s^2 | Y: -0.007 m/s^2 | Z: -0.007 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 58084 | Pkts: 1117 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 70 | State: [ZUPT] | IMU: 192.6 Hz | dt: 10000 us [4863..15073]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 23 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.48 deg | Pitch: -7.70 deg | Yaw: +0.00 deg
+[LIN-A]  X: -0.005 m/s^2 | Y: -0.006 m/s^2 | Z: +0.038 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 59124 | Pkts: 1137 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 90 | State: [ZUPT] | IMU: 188.0 Hz | dt: 5000 us [4863..15073]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 27 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.46 deg | Pitch: -7.62 deg | Yaw: -0.06 deg
+[LIN-A]  X: -0.026 m/s^2 | Y: +0.027 m/s^2 | Z: +0.021 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 60164 | Pkts: 1157 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 1 B
+[ESP32]  Seq: 110 | State: [ZUPT|SW1] | IMU: 195.0 Hz | dt: 5000 us [4863..15073]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 30 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.56 deg | Pitch: -8.50 deg | Yaw: -0.04 deg
+[LIN-A]  X: +0.006 m/s^2 | Y: +0.019 m/s^2 | Z: +0.005 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 61204 | Pkts: 1177 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 130 | State: [ZUPT|SW1] | IMU: 196.0 Hz | dt: 5000 us [4863..15073]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 30 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.50 deg | Pitch: -8.83 deg | Yaw: -0.03 deg
+[LIN-A]  X: +0.011 m/s^2 | Y: +0.006 m/s^2 | Z: +0.012 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 62244 | Pkts: 1197 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 150 | State: [PAUSED] | IMU: 200.0 Hz | dt: 5000 us [4863..15073]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 35 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.53 deg | Pitch: -8.09 deg | Yaw: -0.06 deg
+[LIN-A]  X: +0.011 m/s^2 | Y: -0.006 m/s^2 | Z: -0.062 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 63284 | Pkts: 1217 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 170 | State: [PAUSED] | IMU: 193.0 Hz | dt: 4995 us [4863..15073]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 43 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.50 deg | Pitch: -7.77 deg | Yaw: -0.13 deg
+[LIN-A]  X: +0.011 m/s^2 | Y: -0.005 m/s^2 | Z: -0.001 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 64324 | Pkts: 1237 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 190 | State: [PAUSED] | IMU: 186.1 Hz | dt: 4944 us [4863..21056]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 58 | ST7789 UI: 25 FPS
+[ATT]    Roll: -2.63 deg | Pitch: -8.93 deg | Yaw: +12.42 deg
+[LIN-A]  X: -0.485 m/s^2 | Y: -1.071 m/s^2 | Z: +1.736 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 65364 | Pkts: 1257 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 210 | State: [PAUSED] | IMU: 180.8 Hz | dt: 5000 us [4863..21056]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 64 | ST7789 UI: 25 FPS
+[ATT]    Roll: -6.31 deg | Pitch: -5.68 deg | Yaw: +25.78 deg
+[LIN-A]  X: +0.004 m/s^2 | Y: +0.288 m/s^2 | Z: +1.679 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 66404 | Pkts: 1277 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 230 | State: [PAUSED] | IMU: 192.0 Hz | dt: 5000 us [4863..21056]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 70 | ST7789 UI: 25 FPS
+[ATT]    Roll: +5.51 deg | Pitch: +0.44 deg | Yaw: -38.61 deg
+[LIN-A]  X: +0.472 m/s^2 | Y: -1.316 m/s^2 | Z: -0.519 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 67444 | Pkts: 1297 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 250 | State: [PAUSED] | IMU: 192.0 Hz | dt: 5000 us [1863..21056]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 81 | ST7789 UI: 25 FPS
+[ATT]    Roll: +8.80 deg | Pitch: +12.90 deg | Yaw: -148.76 deg
+[LIN-A]  X: -3.717 m/s^2 | Y: +0.221 m/s^2 | Z: -1.285 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 68484 | Pkts: 1317 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 14 | State: [PAUSED] | IMU: 179.0 Hz | dt: 5000 us [1863..21056]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 90 | ST7789 UI: 25 FPS
+[ATT]    Roll: +5.20 deg | Pitch: -0.39 deg | Yaw: -156.12 deg
+[LIN-A]  X: -0.883 m/s^2 | Y: -0.418 m/s^2 | Z: +0.074 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 69524 | Pkts: 1337 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 34 | State: [PAUSED] | IMU: 189.0 Hz | dt: 10000 us [1863..21056]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 97 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.38 deg | Pitch: -7.76 deg | Yaw: -112.33 deg
+[LIN-A]  X: +0.945 m/s^2 | Y: -0.018 m/s^2 | Z: +0.734 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 70564 | Pkts: 1357 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 54 | State: [PAUSED] | IMU: 190.0 Hz | dt: 5000 us [1863..21056]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 109 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.31 deg | Pitch: -6.62 deg | Yaw: -91.55 deg
+[LIN-A]  X: -0.387 m/s^2 | Y: -0.312 m/s^2 | Z: -0.800 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 71604 | Pkts: 1377 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 74 | State: [PAUSED] | IMU: 184.0 Hz | dt: 5000 us [1863..21056]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 117 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.20 deg | Pitch: -6.27 deg | Yaw: -90.82 deg
+[LIN-A]  X: +0.139 m/s^2 | Y: -0.134 m/s^2 | Z: -0.091 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 72644 | Pkts: 1397 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 94 | State: [PAUSED] | IMU: 189.0 Hz | dt: 5000 us [1863..21056]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 126 | ST7789 UI: 25 FPS
+[ATT]    Roll: +3.54 deg | Pitch: -6.72 deg | Yaw: -94.65 deg
+[LIN-A]  X: -0.104 m/s^2 | Y: -0.092 m/s^2 | Z: -0.142 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 73684 | Pkts: 1417 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 114 | State: [PAUSED] | IMU: 190.0 Hz | dt: 5000 us [1863..21056]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 133 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.33 deg | Pitch: -6.10 deg | Yaw: -93.31 deg
+[LIN-A]  X: -0.010 m/s^2 | Y: +0.281 m/s^2 | Z: +0.305 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 74724 | Pkts: 1437 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 134 | State: [PAUSED] | IMU: 190.0 Hz | dt: 5000 us [1863..21056]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 133 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.53 deg | Pitch: -5.06 deg | Yaw: -94.19 deg
+[LIN-A]  X: +0.548 m/s^2 | Y: -0.780 m/s^2 | Z: +0.426 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 75764 | Pkts: 1457 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 154 | State: [PAUSED] | IMU: 200.0 Hz | dt: 5000 us [1863..21056]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 137 | ST7789 UI: 25 FPS
+[ATT]    Roll: +1.81 deg | Pitch: -4.34 deg | Yaw: -95.76 deg
+[LIN-A]  X: +0.034 m/s^2 | Y: -0.058 m/s^2 | Z: -0.108 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 76804 | Pkts: 1477 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 174 | State: [PAUSED|SW1] | IMU: 196.0 Hz | dt: 5000 us [1863..21056]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 139 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.80 deg | Pitch: -4.50 deg | Yaw: -95.82 deg
+[LIN-A]  X: -0.019 m/s^2 | Y: +0.060 m/s^2 | Z: -0.154 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 77844 | Pkts: 1497 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 194 | State: [PAUSED|SW1] | IMU: 196.0 Hz | dt: 5000 us [1863..21056]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 139 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.73 deg | Pitch: -5.00 deg | Yaw: -94.54 deg
+[LIN-A]  X: +0.176 m/s^2 | Y: +0.029 m/s^2 | Z: -0.204 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 78884 | Pkts: 1517 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 214 | State: [MOVING] | IMU: 200.0 Hz | dt: 5000 us [1863..21056]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 145 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.55 deg | Pitch: -4.71 deg | Yaw: -94.87 deg
+[LIN-A]  X: -0.073 m/s^2 | Y: +0.193 m/s^2 | Z: -0.098 m/s^2
+[VEL]    X: -0.023 m/s   | Y: +0.025 m/s   | Z: +0.000 m/s
+[POS]    X: -0.014 m     | Y: -0.003 m     | Z: +0.000 m     | Path: 0.016 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 79924 | Pkts: 1537 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 234 | State: [MOVING] | IMU: 187.0 Hz | dt: 9954 us [1863..21056]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 160 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.13 deg | Pitch: -4.97 deg | Yaw: -93.41 deg
+[LIN-A]  X: -0.191 m/s^2 | Y: -0.710 m/s^2 | Z: -0.276 m/s^2
+[VEL]    X: +0.082 m/s   | Y: +0.158 m/s   | Z: +0.000 m/s
+[POS]    X: +0.011 m     | Y: +0.151 m     | Z: +0.000 m     | Path: 0.184 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 80964 | Pkts: 1557 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 254 | State: [MOVING] | IMU: 179.0 Hz | dt: 15046 us [1863..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 177 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.49 deg | Pitch: -4.99 deg | Yaw: -94.54 deg
+[LIN-A]  X: +0.321 m/s^2 | Y: +0.241 m/s^2 | Z: -0.877 m/s^2
+[VEL]    X: +0.072 m/s   | Y: -0.079 m/s   | Z: +0.000 m/s
+[POS]    X: +0.032 m     | Y: +0.234 m     | Z: +0.000 m     | Path: 0.305 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 82004 | Pkts: 1577 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 18 | State: [MOVING] | IMU: 175.0 Hz | dt: 5000 us [1863..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 194 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.28 deg | Pitch: -2.89 deg | Yaw: -94.80 deg
+[LIN-A]  X: -0.146 m/s^2 | Y: -0.478 m/s^2 | Z: +1.149 m/s^2
+[VEL]    X: +0.015 m/s   | Y: -0.234 m/s   | Z: +0.000 m/s
+[POS]    X: +0.119 m     | Y: +0.080 m     | Z: +0.000 m     | Path: 0.502 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 83044 | Pkts: 1597 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 38 | State: [MOVING] | IMU: 173.8 Hz | dt: 5000 us [1863..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 212 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.29 deg | Pitch: -5.92 deg | Yaw: -95.72 deg
+[LIN-A]  X: -0.350 m/s^2 | Y: -0.336 m/s^2 | Z: -0.702 m/s^2
+[VEL]    X: +0.105 m/s   | Y: -0.577 m/s   | Z: +0.000 m/s
+[POS]    X: +0.224 m     | Y: -0.329 m     | Z: +0.000 m     | Path: 0.928 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 84084 | Pkts: 1617 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 58 | State: [MOVING] | IMU: 174.0 Hz | dt: 5000 us [1863..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 227 | ST7789 UI: 24 FPS
+[ATT]    Roll: +1.26 deg | Pitch: -6.50 deg | Yaw: -100.27 deg
+[LIN-A]  X: +0.288 m/s^2 | Y: +0.070 m/s^2 | Z: +0.093 m/s^2
+[VEL]    X: +0.043 m/s   | Y: -0.889 m/s   | Z: +0.000 m/s
+[POS]    X: +0.226 m     | Y: -0.984 m     | Z: +0.000 m     | Path: 1.584 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 85124 | Pkts: 1637 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 78 | State: [MOVING] | IMU: 181.0 Hz | dt: 5000 us [1863..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 247 | ST7789 UI: 24 FPS
+[ATT]    Roll: +0.65 deg | Pitch: -5.56 deg | Yaw: -98.40 deg
+[LIN-A]  X: +0.072 m/s^2 | Y: -0.067 m/s^2 | Z: +0.021 m/s^2
+[VEL]    X: +0.008 m/s   | Y: +0.034 m/s   | Z: +0.000 m/s
+[POS]    X: +0.236 m     | Y: -1.539 m     | Z: +0.000 m     | Path: 2.151 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 86164 | Pkts: 1657 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 98 | State: [ZUPT] | IMU: 170.0 Hz | dt: 5000 us [1863..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 254 | ST7789 UI: 26 FPS
+[ATT]    Roll: +1.79 deg | Pitch: -6.67 deg | Yaw: -97.70 deg
+[LIN-A]  X: +0.037 m/s^2 | Y: +0.048 m/s^2 | Z: -0.001 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.244 m     | Y: -1.502 m     | Z: +0.000 m     | Path: 2.189 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 87204 | Pkts: 1677 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 118 | State: [ZUPT] | IMU: 190.0 Hz | dt: 5000 us [1863..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 265 | ST7789 UI: 26 FPS
+[ATT]    Roll: +1.90 deg | Pitch: -6.98 deg | Yaw: -98.60 deg
+[LIN-A]  X: +0.046 m/s^2 | Y: +0.004 m/s^2 | Z: -0.145 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.244 m     | Y: -1.502 m     | Z: +0.000 m     | Path: 2.189 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 88244 | Pkts: 1697 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 138 | State: [ZUPT] | IMU: 185.6 Hz | dt: 5000 us [1863..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 281 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.58 deg | Pitch: -6.40 deg | Yaw: -98.59 deg
+[LIN-A]  X: +0.020 m/s^2 | Y: +0.002 m/s^2 | Z: -0.191 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.244 m     | Y: -1.502 m     | Z: +0.000 m     | Path: 2.189 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 89284 | Pkts: 1717 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 158 | State: [ZUPT|SW1] | IMU: 179.0 Hz | dt: 5000 us [1863..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 284 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.52 deg | Pitch: -6.86 deg | Yaw: -98.49 deg
+[LIN-A]  X: +0.042 m/s^2 | Y: -0.010 m/s^2 | Z: +0.035 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.247 m     | Y: -1.507 m     | Z: +0.000 m     | Path: 2.195 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 90324 | Pkts: 1737 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 178 | State: [MOVING|SW1] | IMU: 196.0 Hz | dt: 5000 us [1863..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 284 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.21 deg | Pitch: -7.19 deg | Yaw: -98.28 deg
+[LIN-A]  X: -0.070 m/s^2 | Y: +0.137 m/s^2 | Z: +0.070 m/s^2
+[VEL]    X: +0.000 m/s   | Y: -0.013 m/s   | Z: +0.000 m/s
+[POS]    X: +0.247 m     | Y: -1.508 m     | Z: +0.000 m     | Path: 2.196 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 91364 | Pkts: 1757 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 198 | State: [PAUSED] | IMU: 200.0 Hz | dt: 5000 us [1863..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 289 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.36 deg | Pitch: -3.65 deg | Yaw: -101.85 deg
+[LIN-A]  X: +0.633 m/s^2 | Y: +0.171 m/s^2 | Z: +0.131 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.246 m     | Y: -1.511 m     | Z: +0.000 m     | Path: 2.199 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 92404 | Pkts: 1777 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 218 | State: [PAUSED] | IMU: 190.8 Hz | dt: 5000 us [1863..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 304 | ST7789 UI: 25 FPS
+[ATT]    Roll: +4.50 deg | Pitch: +0.33 deg | Yaw: +169.21 deg
+[LIN-A]  X: -1.302 m/s^2 | Y: +0.225 m/s^2 | Z: -0.071 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.246 m     | Y: -1.511 m     | Z: +0.000 m     | Path: 2.199 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 93444 | Pkts: 1797 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 238 | State: [PAUSED] | IMU: 176.0 Hz | dt: 1851 us [1851..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 326 | ST7789 UI: 25 FPS
+[ATT]    Roll: +3.87 deg | Pitch: -0.61 deg | Yaw: +101.60 deg
+[LIN-A]  X: +1.444 m/s^2 | Y: +1.247 m/s^2 | Z: -0.306 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 94484 | Pkts: 1817 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 2 | State: [PAUSED] | IMU: 167.2 Hz | dt: 4995 us [1851..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 348 | ST7789 UI: 25 FPS
+[ATT]    Roll: +1.55 deg | Pitch: -4.15 deg | Yaw: +88.34 deg
+[LIN-A]  X: +0.314 m/s^2 | Y: +0.348 m/s^2 | Z: +0.390 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 95524 | Pkts: 1837 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 22 | State: [PAUSED] | IMU: 168.0 Hz | dt: 4995 us [1851..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 364 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.08 deg | Pitch: -7.94 deg | Yaw: +89.91 deg
+[LIN-A]  X: +0.076 m/s^2 | Y: +0.023 m/s^2 | Z: -0.157 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 96564 | Pkts: 1857 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 42 | State: [PAUSED|SW1] | IMU: 176.2 Hz | dt: 5000 us [1851..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 367 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.23 deg | Pitch: -7.99 deg | Yaw: +89.80 deg
+[LIN-A]  X: -0.082 m/s^2 | Y: -0.004 m/s^2 | Z: -0.077 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 97604 | Pkts: 1877 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 62 | State: [MOVING] | IMU: 198.0 Hz | dt: 5000 us [1851..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 376 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.81 deg | Pitch: -7.98 deg | Yaw: +89.53 deg
+[LIN-A]  X: +0.296 m/s^2 | Y: -0.146 m/s^2 | Z: -0.534 m/s^2
+[VEL]    X: +0.047 m/s   | Y: -0.006 m/s   | Z: +0.000 m/s
+[POS]    X: +0.002 m     | Y: +0.007 m     | Z: +0.000 m     | Path: 0.012 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 98644 | Pkts: 1897 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 82 | State: [MOVING] | IMU: 186.0 Hz | dt: 5009 us [1851..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 392 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.69 deg | Pitch: -4.43 deg | Yaw: +90.55 deg
+[LIN-A]  X: -0.404 m/s^2 | Y: +0.153 m/s^2 | Z: -0.781 m/s^2
+[VEL]    X: -0.125 m/s   | Y: -0.138 m/s   | Z: +0.000 m/s
+[POS]    X: -0.052 m     | Y: -0.192 m     | Z: +0.000 m     | Path: 0.230 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 99684 | Pkts: 1917 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 102 | State: [MOVING] | IMU: 175.0 Hz | dt: 4954 us [1851..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 409 | ST7789 UI: 24 FPS
+[ATT]    Roll: -1.04 deg | Pitch: -5.33 deg | Yaw: +88.91 deg
+[LIN-A]  X: -0.248 m/s^2 | Y: -0.369 m/s^2 | Z: -0.415 m/s^2
+[VEL]    X: -0.074 m/s   | Y: +0.095 m/s   | Z: +0.000 m/s
+[POS]    X: -0.085 m     | Y: -0.258 m     | Z: +0.000 m     | Path: 0.369 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 100724 | Pkts: 1937 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 122 | State: [MOVING] | IMU: 176.0 Hz | dt: 5000 us [1851..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 425 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.49 deg | Pitch: -3.63 deg | Yaw: +87.90 deg
+[LIN-A]  X: -0.378 m/s^2 | Y: +0.710 m/s^2 | Z: -0.855 m/s^2
+[VEL]    X: +0.038 m/s   | Y: +0.374 m/s   | Z: +0.000 m/s
+[POS]    X: -0.119 m     | Y: -0.044 m     | Z: +0.000 m     | Path: 0.597 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 101764 | Pkts: 1957 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 142 | State: [MOVING] | IMU: 180.0 Hz | dt: 5000 us [1851..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 436 | ST7789 UI: 24 FPS
+[ATT]    Roll: -1.42 deg | Pitch: -6.90 deg | Yaw: +91.85 deg
+[LIN-A]  X: +0.094 m/s^2 | Y: -0.155 m/s^2 | Z: -0.567 m/s^2
+[VEL]    X: +0.038 m/s   | Y: +0.695 m/s   | Z: +0.000 m/s
+[POS]    X: -0.159 m     | Y: +0.519 m     | Z: +0.000 m     | Path: 1.163 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 102804 | Pkts: 1977 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 162 | State: [MOVING] | IMU: 183.0 Hz | dt: 5000 us [1851..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 451 | ST7789 UI: 23 FPS
+[ATT]    Roll: -0.18 deg | Pitch: -7.51 deg | Yaw: +90.83 deg
+[LIN-A]  X: +0.344 m/s^2 | Y: -0.009 m/s^2 | Z: -0.136 m/s^2
+[VEL]    X: -0.172 m/s   | Y: +1.319 m/s   | Z: +0.000 m/s
+[POS]    X: -0.234 m     | Y: +1.516 m     | Z: +0.000 m     | Path: 2.168 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 103844 | Pkts: 1997 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 182 | State: [ZUPT] | IMU: 174.8 Hz | dt: 5000 us [1851..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 470 | ST7789 UI: 24 FPS
+[ATT]    Roll: +0.67 deg | Pitch: -6.30 deg | Yaw: +89.48 deg
+[LIN-A]  X: +0.057 m/s^2 | Y: -0.010 m/s^2 | Z: -0.009 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: -0.323 m     | Y: +2.235 m     | Z: +0.000 m     | Path: 2.893 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 104884 | Pkts: 2017 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 202 | State: [ZUPT] | IMU: 179.8 Hz | dt: 5000 us [1851..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 483 | ST7789 UI: 28 FPS
+[ATT]    Roll: +0.44 deg | Pitch: -6.13 deg | Yaw: +88.27 deg
+[LIN-A]  X: +0.092 m/s^2 | Y: -0.012 m/s^2 | Z: -0.149 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: -0.321 m     | Y: +2.234 m     | Z: +0.000 m     | Path: 2.895 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 105924 | Pkts: 2037 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 222 | State: [MOVING|SW1] | IMU: 182.0 Hz | dt: 5000 us [1851..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 486 | ST7789 UI: 28 FPS
+[ATT]    Roll: +0.41 deg | Pitch: -5.33 deg | Yaw: +88.65 deg
+[LIN-A]  X: +0.109 m/s^2 | Y: -0.117 m/s^2 | Z: -0.008 m/s^2
+[VEL]    X: -0.014 m/s   | Y: -0.012 m/s   | Z: +0.000 m/s
+[POS]    X: -0.327 m     | Y: +2.230 m     | Z: +0.000 m     | Path: 2.906 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 106964 | Pkts: 2057 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 242 | State: [PAUSED] | IMU: 194.0 Hz | dt: 5000 us [1851..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 489 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.57 deg | Pitch: -5.29 deg | Yaw: +88.88 deg
+[LIN-A]  X: +0.069 m/s^2 | Y: +0.010 m/s^2 | Z: -0.133 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: -0.329 m     | Y: +2.228 m     | Z: +0.000 m     | Path: 2.909 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 108004 | Pkts: 2077 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 6 | State: [PAUSED] | IMU: 194.0 Hz | dt: 5000 us [1851..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 499 | ST7789 UI: 25 FPS
+[ATT]    Roll: +6.24 deg | Pitch: -4.64 deg | Yaw: +50.39 deg
+[LIN-A]  X: +0.581 m/s^2 | Y: -0.225 m/s^2 | Z: +0.571 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 109044 | Pkts: 2097 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 26 | State: [PAUSED] | IMU: 180.6 Hz | dt: 5000 us [1851..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 512 | ST7789 UI: 25 FPS
+[ATT]    Roll: +4.10 deg | Pitch: -0.76 deg | Yaw: -40.08 deg
+[LIN-A]  X: +0.606 m/s^2 | Y: -2.842 m/s^2 | Z: -0.144 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 110084 | Pkts: 2117 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 46 | State: [PAUSED] | IMU: 181.0 Hz | dt: 5000 us [1851..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 529 | ST7789 UI: 25 FPS
+[ATT]    Roll: +1.00 deg | Pitch: -1.48 deg | Yaw: -81.78 deg
+[LIN-A]  X: -1.193 m/s^2 | Y: -2.031 m/s^2 | Z: +0.388 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 111124 | Pkts: 2137 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 66 | State: [PAUSED] | IMU: 174.8 Hz | dt: 4995 us [1841..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 553 | ST7789 UI: 25 FPS
+[ATT]    Roll: +1.17 deg | Pitch: -3.80 deg | Yaw: -88.66 deg
+[LIN-A]  X: +0.036 m/s^2 | Y: -0.292 m/s^2 | Z: +0.934 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 112164 | Pkts: 2157 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 86 | State: [PAUSED] | IMU: 165.0 Hz | dt: 5000 us [1841..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 573 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.35 deg | Pitch: -4.86 deg | Yaw: -87.85 deg
+[LIN-A]  X: -0.069 m/s^2 | Y: -0.146 m/s^2 | Z: -0.250 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 113204 | Pkts: 2177 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 1 B
+[ESP32]  Seq: 106 | State: [PAUSED|SW1] | IMU: 174.8 Hz | dt: 5000 us [1841..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 573 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.72 deg | Pitch: -6.09 deg | Yaw: -88.69 deg
+[LIN-A]  X: +0.116 m/s^2 | Y: +0.026 m/s^2 | Z: +0.027 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 114244 | Pkts: 2197 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 126 | State: [MOVING] | IMU: 200.0 Hz | dt: 5000 us [1841..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 580 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.16 deg | Pitch: -6.43 deg | Yaw: -89.86 deg
+[LIN-A]  X: -0.145 m/s^2 | Y: +0.131 m/s^2 | Z: -0.396 m/s^2
+[VEL]    X: -0.035 m/s   | Y: +0.017 m/s   | Z: +0.000 m/s
+[POS]    X: -0.012 m     | Y: +0.002 m     | Z: +0.000 m     | Path: 0.014 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 115284 | Pkts: 2217 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 146 | State: [MOVING] | IMU: 188.8 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 593 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.32 deg | Pitch: -7.27 deg | Yaw: -87.02 deg
+[LIN-A]  X: -0.440 m/s^2 | Y: +0.183 m/s^2 | Z: -1.174 m/s^2
+[VEL]    X: -0.025 m/s   | Y: +0.138 m/s   | Z: +0.000 m/s
+[POS]    X: +0.029 m     | Y: +0.181 m     | Z: +0.000 m     | Path: 0.200 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 116324 | Pkts: 2237 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 166 | State: [MOVING] | IMU: 179.6 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 604 | ST7789 UI: 24 FPS
+[ATT]    Roll: -1.92 deg | Pitch: -4.87 deg | Yaw: -87.98 deg
+[LIN-A]  X: +0.229 m/s^2 | Y: -0.808 m/s^2 | Z: +2.148 m/s^2
+[VEL]    X: +0.099 m/s   | Y: -0.059 m/s   | Z: +0.000 m/s
+[POS]    X: +0.001 m     | Y: +0.234 m     | Z: +0.000 m     | Path: 0.322 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 117364 | Pkts: 2257 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 186 | State: [MOVING] | IMU: 186.0 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 618 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.35 deg | Pitch: -5.70 deg | Yaw: -92.65 deg
+[LIN-A]  X: +0.365 m/s^2 | Y: +0.147 m/s^2 | Z: -1.181 m/s^2
+[VEL]    X: +0.163 m/s   | Y: -0.584 m/s   | Z: +0.000 m/s
+[POS]    X: +0.064 m     | Y: -0.088 m     | Z: +0.000 m     | Path: 0.653 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 118404 | Pkts: 2277 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 206 | State: [MOVING] | IMU: 175.9 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 643 | ST7789 UI: 24 FPS
+[ATT]    Roll: -0.56 deg | Pitch: -7.54 deg | Yaw: -89.47 deg
+[LIN-A]  X: +0.569 m/s^2 | Y: -0.939 m/s^2 | Z: +0.095 m/s^2
+[VEL]    X: +0.165 m/s   | Y: -0.862 m/s   | Z: +0.000 m/s
+[POS]    X: +0.234 m     | Y: -0.787 m     | Z: +0.000 m     | Path: 1.374 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 119444 | Pkts: 2297 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 226 | State: [MOVING] | IMU: 163.8 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 662 | ST7789 UI: 23 FPS
+[ATT]    Roll: -0.56 deg | Pitch: -8.28 deg | Yaw: -87.75 deg
+[LIN-A]  X: +0.022 m/s^2 | Y: -0.004 m/s^2 | Z: -0.074 m/s^2
+[VEL]    X: +0.270 m/s   | Y: -1.032 m/s   | Z: +0.000 m/s
+[POS]    X: +0.509 m     | Y: -1.826 m     | Z: +0.000 m     | Path: 2.449 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 120484 | Pkts: 2317 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 246 | State: [MOVING] | IMU: 174.8 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 674 | ST7789 UI: 25 FPS
+[ATT]    Roll: +1.17 deg | Pitch: -9.30 deg | Yaw: -88.82 deg
+[LIN-A]  X: +0.010 m/s^2 | Y: +0.003 m/s^2 | Z: +0.170 m/s^2
+[VEL]    X: +0.004 m/s   | Y: -0.003 m/s   | Z: +0.000 m/s
+[POS]    X: +0.573 m     | Y: -2.067 m     | Z: +0.000 m     | Path: 2.699 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 121524 | Pkts: 2337 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 10 | State: [MOVING] | IMU: 177.8 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 694 | ST7789 UI: 29 FPS
+[ATT]    Roll: +1.68 deg | Pitch: -8.06 deg | Yaw: -90.85 deg
+[LIN-A]  X: -0.040 m/s^2 | Y: +0.026 m/s^2 | Z: +0.430 m/s^2
+[VEL]    X: -0.003 m/s   | Y: -0.015 m/s   | Z: +0.000 m/s
+[POS]    X: +0.572 m     | Y: -2.073 m     | Z: +0.000 m     | Path: 2.705 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 122564 | Pkts: 2357 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 30 | State: [ZUPT|SW1] | IMU: 171.1 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 701 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.86 deg | Pitch: -7.63 deg | Yaw: -90.89 deg
+[LIN-A]  X: +0.166 m/s^2 | Y: -0.259 m/s^2 | Z: -0.160 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.572 m     | Y: -2.069 m     | Z: +0.000 m     | Path: 2.711 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 123604 | Pkts: 2377 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 50 | State: [PAUSED] | IMU: 197.0 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 706 | ST7789 UI: 25 FPS
+[ATT]    Roll: +1.27 deg | Pitch: -7.07 deg | Yaw: -91.29 deg
+[LIN-A]  X: +0.020 m/s^2 | Y: +0.001 m/s^2 | Z: -0.121 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.572 m     | Y: -2.070 m     | Z: +0.000 m     | Path: 2.712 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 124644 | Pkts: 2397 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 70 | State: [PAUSED] | IMU: 189.0 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 714 | ST7789 UI: 25 FPS
+[ATT]    Roll: +2.26 deg | Pitch: -6.05 deg | Yaw: -91.62 deg
+[LIN-A]  X: +0.145 m/s^2 | Y: -0.039 m/s^2 | Z: -0.177 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 125684 | Pkts: 2417 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 90 | State: [PAUSED] | IMU: 191.0 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 733 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.80 deg | Pitch: -8.74 deg | Yaw: -89.26 deg
+[LIN-A]  X: -0.049 m/s^2 | Y: +0.015 m/s^2 | Z: +0.022 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 126724 | Pkts: 2437 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 110 | State: [PAUSED] | IMU: 173.0 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 750 | ST7789 UI: 25 FPS
+[ATT]    Roll: +7.02 deg | Pitch: -2.78 deg | Yaw: -147.21 deg
+[LIN-A]  X: -1.150 m/s^2 | Y: +0.002 m/s^2 | Z: +0.007 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 127764 | Pkts: 2457 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 130 | State: [PAUSED] | IMU: 171.1 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 770 | ST7789 UI: 25 FPS
+[ATT]    Roll: +8.52 deg | Pitch: +1.62 deg | Yaw: +105.66 deg
+[LIN-A]  X: -0.195 m/s^2 | Y: +1.055 m/s^2 | Z: +0.656 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 128804 | Pkts: 2477 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 150 | State: [PAUSED] | IMU: 169.0 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 790 | ST7789 UI: 25 FPS
+[ATT]    Roll: +1.85 deg | Pitch: -0.65 deg | Yaw: +95.88 deg
+[LIN-A]  X: +0.215 m/s^2 | Y: +0.891 m/s^2 | Z: -0.079 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 129844 | Pkts: 2497 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 170 | State: [PAUSED|SW1] | IMU: 177.0 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 804 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.09 deg | Pitch: -6.49 deg | Yaw: +94.27 deg
+[LIN-A]  X: +0.204 m/s^2 | Y: +0.001 m/s^2 | Z: +0.105 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 130885 | Pkts: 2517 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 2 B
+[ESP32]  Seq: 190 | State: [MOVING] | IMU: 185.0 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 806 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.95 deg | Pitch: -5.65 deg | Yaw: +92.63 deg
+[LIN-A]  X: +0.050 m/s^2 | Y: -0.050 m/s^2 | Z: -0.223 m/s^2
+[VEL]    X: +0.020 m/s   | Y: -0.002 m/s   | Z: +0.000 m/s
+[POS]    X: +0.001 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.001 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 131924 | Pkts: 2537 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 1 B
+[ESP32]  Seq: 210 | State: [MOVING] | IMU: 190.0 Hz | dt: 10000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 827 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.93 deg | Pitch: -6.07 deg | Yaw: +93.75 deg
+[LIN-A]  X: -0.300 m/s^2 | Y: -0.577 m/s^2 | Z: +0.329 m/s^2
+[VEL]    X: -0.124 m/s   | Y: -0.348 m/s   | Z: +0.000 m/s
+[POS]    X: -0.001 m     | Y: -0.086 m     | Z: +0.000 m     | Path: 0.110 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 132964 | Pkts: 2557 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 1 B
+[ESP32]  Seq: 230 | State: [MOVING] | IMU: 173.8 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 841 | ST7789 UI: 24 FPS
+[ATT]    Roll: -1.56 deg | Pitch: -6.75 deg | Yaw: +95.67 deg
+[LIN-A]  X: +0.407 m/s^2 | Y: +1.507 m/s^2 | Z: +0.299 m/s^2
+[VEL]    X: -0.072 m/s   | Y: -0.167 m/s   | Z: +0.000 m/s
+[POS]    X: -0.125 m     | Y: -0.369 m     | Z: +0.000 m     | Path: 0.421 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 134004 | Pkts: 2577 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 1 B
+[ESP32]  Seq: 250 | State: [MOVING] | IMU: 177.0 Hz | dt: 15046 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 856 | ST7789 UI: 25 FPS
+[ATT]    Roll: -3.15 deg | Pitch: -7.21 deg | Yaw: +98.52 deg
+[LIN-A]  X: +0.168 m/s^2 | Y: -0.331 m/s^2 | Z: -1.392 m/s^2
+[VEL]    X: -0.184 m/s   | Y: +0.179 m/s   | Z: +0.000 m/s
+[POS]    X: -0.295 m     | Y: -0.349 m     | Z: +0.000 m     | Path: 0.616 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 135044 | Pkts: 2597 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 1 B
+[ESP32]  Seq: 14 | State: [MOVING] | IMU: 181.0 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 870 | ST7789 UI: 24 FPS
+[ATT]    Roll: -2.06 deg | Pitch: -4.15 deg | Yaw: +96.17 deg
+[LIN-A]  X: +0.639 m/s^2 | Y: +1.615 m/s^2 | Z: +1.594 m/s^2
+[VEL]    X: -0.353 m/s   | Y: +0.424 m/s   | Z: +0.000 m/s
+[POS]    X: -0.548 m     | Y: -0.059 m     | Z: +0.000 m     | Path: 1.002 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 136084 | Pkts: 2617 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 34 | State: [MOVING] | IMU: 179.6 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 888 | ST7789 UI: 24 FPS
+[ATT]    Roll: +0.09 deg | Pitch: -6.11 deg | Yaw: +92.14 deg
+[LIN-A]  X: -0.250 m/s^2 | Y: +0.450 m/s^2 | Z: -1.040 m/s^2
+[VEL]    X: -0.394 m/s   | Y: +0.948 m/s   | Z: +0.000 m/s
+[POS]    X: -0.833 m     | Y: +0.597 m     | Z: +0.000 m     | Path: 1.719 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 137124 | Pkts: 2637 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 1 B
+[ESP32]  Seq: 54 | State: [MOVING] | IMU: 176.0 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 902 | ST7789 UI: 24 FPS
+[ATT]    Roll: -0.73 deg | Pitch: -6.90 deg | Yaw: +94.45 deg
+[LIN-A]  X: -0.117 m/s^2 | Y: +0.002 m/s^2 | Z: +0.119 m/s^2
+[VEL]    X: -0.324 m/s   | Y: +0.976 m/s   | Z: +0.000 m/s
+[POS]    X: -1.182 m     | Y: +1.596 m     | Z: +0.000 m     | Path: 2.778 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 138164 | Pkts: 2657 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 74 | State: [ZUPT] | IMU: 180.8 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 916 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.47 deg | Pitch: -6.27 deg | Yaw: +94.32 deg
+[LIN-A]  X: -0.044 m/s^2 | Y: -0.019 m/s^2 | Z: -0.026 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: -1.286 m     | Y: +1.901 m     | Z: +0.000 m     | Path: 3.101 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 139204 | Pkts: 2677 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 94 | State: [MOVING|SW1] | IMU: 179.0 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 932 | ST7789 UI: 29 FPS
+[ATT]    Roll: -0.53 deg | Pitch: -6.84 deg | Yaw: +93.28 deg
+[LIN-A]  X: -0.221 m/s^2 | Y: +0.252 m/s^2 | Z: -0.060 m/s^2
+[VEL]    X: -0.001 m/s   | Y: +0.003 m/s   | Z: +0.000 m/s
+[POS]    X: -1.283 m     | Y: +1.899 m     | Z: +0.000 m     | Path: 3.105 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 140244 | Pkts: 2697 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 1 B
+[ESP32]  Seq: 114 | State: [MOVING|SW1] | IMU: 179.0 Hz | dt: 4999 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 940 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.02 deg | Pitch: -7.57 deg | Yaw: +92.23 deg
+[LIN-A]  X: +0.020 m/s^2 | Y: +0.082 m/s^2 | Z: +0.052 m/s^2
+[VEL]    X: +0.004 m/s   | Y: +0.015 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.006 m     | Z: +0.000 m     | Path: 0.008 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 141285 | Pkts: 2717 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 1 B
+[ESP32]  Seq: 134 | State: [MOVING|SW1] | IMU: 189.0 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 940 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.43 deg | Pitch: -8.40 deg | Yaw: +91.92 deg
+[LIN-A]  X: +0.051 m/s^2 | Y: -0.141 m/s^2 | Z: +0.326 m/s^2
+[VEL]    X: +0.002 m/s   | Y: +0.001 m/s   | Z: +0.000 m/s
+[POS]    X: +0.009 m     | Y: +0.011 m     | Z: +0.000 m     | Path: 0.018 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 142324 | Pkts: 2737 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 2 B
+[ESP32]  Seq: 154 | State: [PAUSED] | IMU: 200.0 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 950 | ST7789 UI: 25 FPS
+[ATT]    Roll: +4.43 deg | Pitch: -7.27 deg | Yaw: +72.69 deg
+[LIN-A]  X: -0.468 m/s^2 | Y: +0.077 m/s^2 | Z: +0.479 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.010 m     | Y: +0.010 m     | Z: +0.000 m     | Path: 0.019 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 143364 | Pkts: 2757 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 2 B
+[ESP32]  Seq: 174 | State: [PAUSED] | IMU: 181.0 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 972 | ST7789 UI: 25 FPS
+[ATT]    Roll: +6.45 deg | Pitch: +1.76 deg | Yaw: -25.70 deg
+[LIN-A]  X: +1.428 m/s^2 | Y: -2.306 m/s^2 | Z: -0.381 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.010 m     | Y: +0.010 m     | Z: +0.000 m     | Path: 0.019 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 144404 | Pkts: 2777 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 2 B
+[ESP32]  Seq: 194 | State: [PAUSED] | IMU: 176.0 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 989 | ST7789 UI: 25 FPS
+[ATT]    Roll: +3.29 deg | Pitch: -0.21 deg | Yaw: -76.92 deg
+[LIN-A]  X: -0.633 m/s^2 | Y: -0.751 m/s^2 | Z: -0.610 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.010 m     | Y: +0.010 m     | Z: +0.000 m     | Path: 0.019 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 145445 | Pkts: 2797 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 1 B
+[ESP32]  Seq: 214 | State: [PAUSED|SW1] | IMU: 179.8 Hz | dt: 4995 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 1001 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.36 deg | Pitch: -4.77 deg | Yaw: -79.42 deg
+[LIN-A]  X: -0.142 m/s^2 | Y: -0.528 m/s^2 | Z: -0.070 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.010 m     | Y: +0.010 m     | Z: +0.000 m     | Path: 0.019 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 146487 | Pkts: 2817 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 2 B
+[ESP32]  Seq: 234 | State: [PAUSED|SW1] | IMU: 185.0 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 1001 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.96 deg | Pitch: -8.05 deg | Yaw: -78.51 deg
+[LIN-A]  X: +0.006 m/s^2 | Y: -0.052 m/s^2 | Z: -0.037 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.010 m     | Y: +0.010 m     | Z: +0.000 m     | Path: 0.019 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 147524 | Pkts: 2837 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 254 | State: [MOVING] | IMU: 200.0 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 1011 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.86 deg | Pitch: -6.69 deg | Yaw: -78.55 deg
+[LIN-A]  X: -0.297 m/s^2 | Y: +0.311 m/s^2 | Z: +0.100 m/s^2
+[VEL]    X: -0.051 m/s   | Y: +0.020 m/s   | Z: +0.000 m/s
+[POS]    X: +0.004 m     | Y: +0.014 m     | Z: +0.000 m     | Path: 0.026 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 148564 | Pkts: 2857 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 18 | State: [MOVING] | IMU: 184.0 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 1024 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.87 deg | Pitch: -4.90 deg | Yaw: -76.80 deg
+[LIN-A]  X: -0.045 m/s^2 | Y: -0.428 m/s^2 | Z: -0.048 m/s^2
+[VEL]    X: +0.137 m/s   | Y: +0.328 m/s   | Z: +0.000 m/s
+[POS]    X: +0.040 m     | Y: +0.274 m     | Z: +0.000 m     | Path: 0.303 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 149604 | Pkts: 2877 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 38 | State: [MOVING] | IMU: 184.8 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 1036 | ST7789 UI: 24 FPS
+[ATT]    Roll: -0.85 deg | Pitch: -4.43 deg | Yaw: -79.52 deg
+[LIN-A]  X: +0.262 m/s^2 | Y: +0.445 m/s^2 | Z: -0.833 m/s^2
+[VEL]    X: +0.227 m/s   | Y: +0.223 m/s   | Z: +0.000 m/s
+[POS]    X: +0.151 m     | Y: +0.571 m     | Z: +0.000 m     | Path: 0.631 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 150644 | Pkts: 2897 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 58 | State: [MOVING] | IMU: 180.0 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 1054 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.80 deg | Pitch: -5.26 deg | Yaw: -78.38 deg
+[LIN-A]  X: +0.798 m/s^2 | Y: -0.448 m/s^2 | Z: -0.458 m/s^2
+[VEL]    X: +0.262 m/s   | Y: -0.067 m/s   | Z: +0.000 m/s
+[POS]    X: +0.396 m     | Y: +0.646 m     | Z: +0.000 m     | Path: 0.899 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 151684 | Pkts: 2917 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 78 | State: [MOVING] | IMU: 173.8 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 1070 | ST7789 UI: 24 FPS
+[ATT]    Roll: -1.56 deg | Pitch: -5.88 deg | Yaw: -76.65 deg
+[LIN-A]  X: -0.354 m/s^2 | Y: +0.369 m/s^2 | Z: -0.441 m/s^2
+[VEL]    X: +0.371 m/s   | Y: -0.229 m/s   | Z: +0.000 m/s
+[POS]    X: +0.790 m     | Y: +0.505 m     | Z: +0.000 m     | Path: 1.323 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 152724 | Pkts: 2937 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 98 | State: [MOVING] | IMU: 181.6 Hz | dt: 4996 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 1084 | ST7789 UI: 24 FPS
+[ATT]    Roll: -0.49 deg | Pitch: -7.73 deg | Yaw: -79.85 deg
+[LIN-A]  X: -0.040 m/s^2 | Y: +0.212 m/s^2 | Z: -1.144 m/s^2
+[VEL]    X: +0.533 m/s   | Y: -0.575 m/s   | Z: +0.000 m/s
+[POS]    X: +1.221 m     | Y: +0.119 m     | Z: +0.000 m     | Path: 1.903 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 153764 | Pkts: 2957 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 118 | State: [ZUPT|SW1] | IMU: 179.8 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 1088 | ST7789 UI: 24 FPS
+[ATT]    Roll: -0.01 deg | Pitch: -6.26 deg | Yaw: -79.22 deg
+[LIN-A]  X: -0.013 m/s^2 | Y: +0.027 m/s^2 | Z: -0.083 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +1.560 m     | Y: -0.219 m     | Z: +0.000 m     | Path: 2.382 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 154804 | Pkts: 2977 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 138 | State: [ZUPT] | IMU: 198.0 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 1104 | ST7789 UI: 29 FPS
+[ATT]    Roll: +0.59 deg | Pitch: -4.22 deg | Yaw: -78.46 deg
+[LIN-A]  X: +0.019 m/s^2 | Y: -0.010 m/s^2 | Z: -0.143 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.001 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 155844 | Pkts: 2997 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 158 | State: [ZUPT|SW1] | IMU: 177.8 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 1104 | ST7789 UI: 27 FPS
+[ATT]    Roll: +0.97 deg | Pitch: -5.48 deg | Yaw: -78.50 deg
+[LIN-A]  X: +0.018 m/s^2 | Y: -0.075 m/s^2 | Z: -0.113 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: -0.001 m     | Y: -0.004 m     | Z: +0.000 m     | Path: 0.004 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 156886 | Pkts: 3017 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 2 B
+[ESP32]  Seq: 178 | State: [PAUSED] | IMU: 200.0 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 1106 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.05 deg | Pitch: -4.54 deg | Yaw: -78.32 deg
+[LIN-A]  X: -0.107 m/s^2 | Y: +0.096 m/s^2 | Z: -0.020 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: -0.002 m     | Y: -0.005 m     | Z: +0.000 m     | Path: 0.006 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 157924 | Pkts: 3037 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 198 | State: [PAUSED] | IMU: 194.0 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 1122 | ST7789 UI: 25 FPS
+[ATT]    Roll: +3.04 deg | Pitch: +2.93 deg | Yaw: -129.87 deg
+[LIN-A]  X: -0.919 m/s^2 | Y: -0.276 m/s^2 | Z: -0.198 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: -0.002 m     | Y: -0.005 m     | Z: +0.000 m     | Path: 0.006 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 158964 | Pkts: 3057 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 218 | State: [PAUSED] | IMU: 176.1 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 1127 | ST7789 UI: 25 FPS
+[ATT]    Roll: +5.37 deg | Pitch: +3.29 deg | Yaw: +120.13 deg
+[LIN-A]  X: +0.102 m/s^2 | Y: +1.694 m/s^2 | Z: -0.518 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: -0.002 m     | Y: -0.005 m     | Z: +0.000 m     | Path: 0.006 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 160004 | Pkts: 3077 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 238 | State: [PAUSED] | IMU: 193.0 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 1140 | ST7789 UI: 25 FPS
+[ATT]    Roll: -10.72 deg | Pitch: -2.49 deg | Yaw: +106.37 deg
+[LIN-A]  X: +0.839 m/s^2 | Y: +0.286 m/s^2 | Z: +0.761 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: -0.002 m     | Y: -0.005 m     | Z: +0.000 m     | Path: 0.006 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 161049 | Pkts: 3097 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 2 B
+[ESP32]  Seq: 2 | State: [PAUSED] | IMU: 183.0 Hz | dt: 4998 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 1151 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.90 deg | Pitch: -3.45 deg | Yaw: +101.42 deg
+[LIN-A]  X: +0.170 m/s^2 | Y: +0.276 m/s^2 | Z: -0.208 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: -0.002 m     | Y: -0.005 m     | Z: +0.000 m     | Path: 0.006 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 9.0 Hz | Bytes: 161512 | Pkts: 3106 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 11 | State: [PAUSED] | IMU: 186.0 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 1158 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.07 deg | Pitch: -5.66 deg | Yaw: +100.96 deg
+[LIN-A]  X: -0.057 m/s^2 | Y: +0.027 m/s^2 | Z: +0.011 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: -0.002 m     | Y: -0.005 m     | Z: +0.000 m     | Path: 0.006 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 0.0 Hz | Bytes: 161512 | Pkts: 3106 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 11 | State: [PAUSED] | IMU: 186.0 Hz | dt: 5000 us [1839..30040]
+[CAL/UI] 1g-Norm: 14686 LSB | I2C Err: 1158 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.07 deg | Pitch: -5.66 deg | Yaw: +100.96 deg
+[LIN-A]  X: -0.057 m/s^2 | Y: +0.027 m/s^2 | Z: +0.011 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: -0.002 m     | Y: -0.005 m     | Z: +0.000 m     | Path: 0.006 m
+============================================================================
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:161512 Pkts:3106 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:161512 Pkts:3106 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:161512 Pkts:3106 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:161512 Pkts:3106 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:161512 Pkts:3106 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:161512 Pkts:3106 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:161512 Pkts:3106 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:161512 Pkts:3106 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:161512 Pkts:3106 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:161512 Pkts:3106 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:161512 Pkts:3106 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:161512 Pkts:3106 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:161512 Pkts:3106 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:161512 Pkts:3106 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:161512 Pkts:3106 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:161512 Pkts:3106 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:161512 Pkts:3106 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:161512 Pkts:3106 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:161512 Pkts:3106 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:161512 Pkts:3106 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:161512 Pkts:3106 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:161512 Pkts:3106 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:161512 Pkts:3106 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:161512 Pkts:3106 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:161512 Pkts:3106 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:161512 Pkts:3106 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:161512 Pkts:3106 CRC_Err:0 Ver_Err:0 HW_Err:0
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 2.0 Hz | Bytes: 161616 | Pkts: 3108 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 1 | State: [ZUPT] | IMU: 200.0 Hz | dt: 5000 us [4886..5005]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.70 deg | Pitch: -8.29 deg | Yaw: -0.06 deg
+[LIN-A]  X: -0.016 m/s^2 | Y: -0.020 m/s^2 | Z: -0.068 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 162656 | Pkts: 3128 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 21 | State: [MOVING] | IMU: 199.6 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.38 deg | Pitch: -7.23 deg | Yaw: +0.74 deg
+[LIN-A]  X: +0.193 m/s^2 | Y: -0.196 m/s^2 | Z: -0.168 m/s^2
+[VEL]    X: +0.016 m/s   | Y: -0.008 m/s   | Z: +0.000 m/s
+[POS]    X: +0.001 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.002 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 163696 | Pkts: 3148 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 41 | State: [MOVING] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.39 deg | Pitch: -6.16 deg | Yaw: +1.13 deg
+[LIN-A]  X: -0.576 m/s^2 | Y: +0.129 m/s^2 | Z: -0.330 m/s^2
+[VEL]    X: -0.255 m/s   | Y: +0.052 m/s   | Z: +0.000 m/s
+[POS]    X: -0.042 m     | Y: -0.010 m     | Z: +0.000 m     | Path: 0.064 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 164736 | Pkts: 3168 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 61 | State: [MOVING] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.07 deg | Pitch: -3.72 deg | Yaw: +4.05 deg
+[LIN-A]  X: -0.050 m/s^2 | Y: -0.084 m/s^2 | Z: -0.152 m/s^2
+[VEL]    X: -0.199 m/s   | Y: -0.022 m/s   | Z: +0.000 m/s
+[POS]    X: -0.184 m     | Y: +0.033 m     | Z: +0.000 m     | Path: 0.220 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 19.0 Hz | Bytes: 165751 | Pkts: 3187 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 2 B
+[ESP32]  Seq: 80 | State: [MOVING] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.35 deg | Pitch: -5.40 deg | Yaw: +3.76 deg
+[LIN-A]  X: +0.646 m/s^2 | Y: -0.260 m/s^2 | Z: -0.156 m/s^2
+[VEL]    X: +0.184 m/s   | Y: -0.020 m/s   | Z: +0.000 m/s
+[POS]    X: -0.198 m     | Y: +0.026 m     | Z: +0.000 m     | Path: 0.291 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 21.0 Hz | Bytes: 166816 | Pkts: 3208 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 101 | State: [MOVING] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.68 deg | Pitch: -5.50 deg | Yaw: +1.32 deg
+[LIN-A]  X: +0.247 m/s^2 | Y: +0.212 m/s^2 | Z: +1.367 m/s^2
+[VEL]    X: +0.344 m/s   | Y: -0.026 m/s   | Z: +0.000 m/s
+[POS]    X: +0.078 m     | Y: -0.067 m     | Z: +0.000 m     | Path: 0.589 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 167856 | Pkts: 3228 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 121 | State: [MOVING] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 24 FPS
+[ATT]    Roll: -0.30 deg | Pitch: -5.06 deg | Yaw: -0.36 deg
+[LIN-A]  X: +0.826 m/s^2 | Y: +0.780 m/s^2 | Z: -0.068 m/s^2
+[VEL]    X: +0.827 m/s   | Y: -0.135 m/s   | Z: +0.000 m/s
+[POS]    X: +0.661 m     | Y: -0.198 m     | Z: +0.000 m     | Path: 1.190 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 168896 | Pkts: 3248 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 141 | State: [MOVING] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 24 FPS
+[ATT]    Roll: +0.43 deg | Pitch: -6.71 deg | Yaw: +1.08 deg
+[LIN-A]  X: +0.079 m/s^2 | Y: +0.034 m/s^2 | Z: +0.074 m/s^2
+[VEL]    X: +1.133 m/s   | Y: -0.200 m/s   | Z: +0.000 m/s
+[POS]    X: +1.667 m     | Y: -0.306 m     | Z: +0.000 m     | Path: 2.203 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 169936 | Pkts: 3268 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 161 | State: [MOVING] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 24 FPS
+[ATT]    Roll: +1.48 deg | Pitch: -5.72 deg | Yaw: -2.11 deg
+[LIN-A]  X: -0.021 m/s^2 | Y: -0.074 m/s^2 | Z: -0.095 m/s^2
+[VEL]    X: +0.005 m/s   | Y: +0.006 m/s   | Z: +0.000 m/s
+[POS]    X: +1.963 m     | Y: -0.352 m     | Z: +0.000 m     | Path: 2.505 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 170976 | Pkts: 3288 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 181 | State: [MOVING|SW1] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 29 FPS
+[ATT]    Roll: +2.60 deg | Pitch: -8.18 deg | Yaw: -3.26 deg
+[LIN-A]  X: -0.084 m/s^2 | Y: +0.163 m/s^2 | Z: -0.115 m/s^2
+[VEL]    X: +0.020 m/s   | Y: +0.024 m/s   | Z: +0.000 m/s
+[POS]    X: +1.966 m     | Y: -0.351 m     | Z: +0.000 m     | Path: 2.515 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 172016 | Pkts: 3308 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 201 | State: [PAUSED] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.09 deg | Pitch: -6.66 deg | Yaw: -3.86 deg
+[LIN-A]  X: -0.146 m/s^2 | Y: +0.419 m/s^2 | Z: +0.436 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +1.972 m     | Y: -0.344 m     | Z: +0.000 m     | Path: 2.525 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 173056 | Pkts: 3328 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 221 | State: [PAUSED] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +3.59 deg | Pitch: -7.23 deg | Yaw: -16.45 deg
+[LIN-A]  X: -0.034 m/s^2 | Y: +0.306 m/s^2 | Z: -0.119 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +1.972 m     | Y: -0.344 m     | Z: +0.000 m     | Path: 2.525 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 174096 | Pkts: 3348 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 241 | State: [PAUSED] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +6.83 deg | Pitch: -2.18 deg | Yaw: -123.87 deg
+[LIN-A]  X: -1.926 m/s^2 | Y: -1.421 m/s^2 | Z: -0.012 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 175136 | Pkts: 3368 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 5 | State: [PAUSED] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +3.56 deg | Pitch: -1.70 deg | Yaw: -175.56 deg
+[LIN-A]  X: -1.452 m/s^2 | Y: +0.610 m/s^2 | Z: -0.297 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 176176 | Pkts: 3388 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 25 | State: [PAUSED|SW1] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.45 deg | Pitch: -6.19 deg | Yaw: -177.00 deg
+[LIN-A]  X: -0.408 m/s^2 | Y: +0.241 m/s^2 | Z: +0.022 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 177216 | Pkts: 3408 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 45 | State: [MOVING] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.40 deg | Pitch: -5.76 deg | Yaw: -178.91 deg
+[LIN-A]  X: -0.020 m/s^2 | Y: +0.079 m/s^2 | Z: +0.019 m/s^2
+[VEL]    X: +0.002 m/s   | Y: +0.024 m/s   | Z: +0.000 m/s
+[POS]    X: -0.002 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.005 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 178256 | Pkts: 3428 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 65 | State: [MOVING] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.02 deg | Pitch: -5.79 deg | Yaw: -178.57 deg
+[LIN-A]  X: -0.776 m/s^2 | Y: +0.208 m/s^2 | Z: -0.204 m/s^2
+[VEL]    X: +0.249 m/s   | Y: -0.129 m/s   | Z: +0.000 m/s
+[POS]    X: +0.254 m     | Y: -0.069 m     | Z: +0.000 m     | Path: 0.273 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 19.0 Hz | Bytes: 179286 | Pkts: 3447 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 2 B
+[ESP32]  Seq: 84 | State: [MOVING] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.81 deg | Pitch: -5.68 deg | Yaw: +179.11 deg
+[LIN-A]  X: +0.303 m/s^2 | Y: -0.189 m/s^2 | Z: +0.135 m/s^2
+[VEL]    X: +0.021 m/s   | Y: -0.109 m/s   | Z: +0.000 m/s
+[POS]    X: +0.404 m     | Y: -0.123 m     | Z: +0.000 m     | Path: 0.450 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 21.0 Hz | Bytes: 180336 | Pkts: 3468 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 105 | State: [MOVING] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.95 deg | Pitch: -1.45 deg | Yaw: -179.26 deg
+[LIN-A]  X: -0.593 m/s^2 | Y: +0.157 m/s^2 | Z: -0.833 m/s^2
+[VEL]    X: -0.513 m/s   | Y: -0.014 m/s   | Z: +0.000 m/s
+[POS]    X: +0.133 m     | Y: -0.196 m     | Z: +0.000 m     | Path: 0.762 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 181376 | Pkts: 3488 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 125 | State: [MOVING] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 24 FPS
+[ATT]    Roll: +0.19 deg | Pitch: -6.30 deg | Yaw: -178.50 deg
+[LIN-A]  X: -0.561 m/s^2 | Y: +0.125 m/s^2 | Z: -0.417 m/s^2
+[VEL]    X: -1.044 m/s   | Y: +0.047 m/s   | Z: +0.000 m/s
+[POS]    X: -0.615 m     | Y: -0.256 m     | Z: +0.000 m     | Path: 1.513 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 18.0 Hz | Bytes: 182361 | Pkts: 3506 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 1 B
+[ESP32]  Seq: 143 | State: [MOVING|SW1] | IMU: 200.0 Hz | dt: 4999 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 24 FPS
+[ATT]    Roll: +0.31 deg | Pitch: -9.13 deg | Yaw: +175.57 deg
+[LIN-A]  X: -0.059 m/s^2 | Y: +0.016 m/s^2 | Z: +0.240 m/s^2
+[VEL]    X: -1.220 m/s   | Y: -0.038 m/s   | Z: +0.000 m/s
+[POS]    X: -1.627 m     | Y: -0.210 m     | Z: +0.000 m     | Path: 2.527 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 22.0 Hz | Bytes: 183456 | Pkts: 3528 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 165 | State: [PAUSED] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 24 FPS
+[ATT]    Roll: +1.02 deg | Pitch: -7.34 deg | Yaw: +178.22 deg
+[LIN-A]  X: -0.103 m/s^2 | Y: -0.058 m/s^2 | Z: -0.078 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: -2.464 m     | Y: -0.211 m     | Z: +0.000 m     | Path: 3.365 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 184496 | Pkts: 3548 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 185 | State: [PAUSED|SW1] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 29 FPS
+[ATT]    Roll: +4.45 deg | Pitch: -7.70 deg | Yaw: +166.54 deg
+[LIN-A]  X: -0.051 m/s^2 | Y: -0.548 m/s^2 | Z: +0.008 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: -2.464 m     | Y: -0.211 m     | Z: +0.000 m     | Path: 3.365 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 185536 | Pkts: 3568 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 205 | State: [PAUSED] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +5.74 deg | Pitch: +2.50 deg | Yaw: +55.16 deg
+[LIN-A]  X: +2.480 m/s^2 | Y: +2.107 m/s^2 | Z: -0.233 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 186576 | Pkts: 3588 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 225 | State: [PAUSED] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +2.54 deg | Pitch: -0.97 deg | Yaw: +0.19 deg
+[LIN-A]  X: +1.072 m/s^2 | Y: -1.468 m/s^2 | Z: -0.178 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 187616 | Pkts: 3608 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 245 | State: [PAUSED|SW1] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +1.56 deg | Pitch: -6.35 deg | Yaw: +0.43 deg
+[LIN-A]  X: +0.418 m/s^2 | Y: +0.030 m/s^2 | Z: -0.067 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 188656 | Pkts: 3628 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 9 | State: [MOVING] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.35 deg | Pitch: -7.68 deg | Yaw: -3.03 deg
+[LIN-A]  X: -0.561 m/s^2 | Y: +0.089 m/s^2 | Z: +0.174 m/s^2
+[VEL]    X: -0.034 m/s   | Y: +0.031 m/s   | Z: +0.000 m/s
+[POS]    X: +0.003 m     | Y: +0.008 m     | Z: +0.000 m     | Path: 0.010 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 189696 | Pkts: 3648 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 29 | State: [MOVING] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +1.94 deg | Pitch: -5.94 deg | Yaw: +0.93 deg
+[LIN-A]  X: -0.205 m/s^2 | Y: -0.247 m/s^2 | Z: -0.843 m/s^2
+[VEL]    X: +0.033 m/s   | Y: -0.071 m/s   | Z: +0.000 m/s
+[POS]    X: -0.124 m     | Y: +0.056 m     | Z: +0.000 m     | Path: 0.161 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 190736 | Pkts: 3668 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 49 | State: [MOVING] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +0.44 deg | Pitch: -3.43 deg | Yaw: +0.51 deg
+[LIN-A]  X: +0.809 m/s^2 | Y: +0.465 m/s^2 | Z: +1.327 m/s^2
+[VEL]    X: +0.202 m/s   | Y: -0.012 m/s   | Z: +0.000 m/s
+[POS]    X: -0.013 m     | Y: -0.057 m     | Z: +0.000 m     | Path: 0.347 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 191776 | Pkts: 3688 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 69 | State: [MOVING] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 24 FPS
+[ATT]    Roll: +0.19 deg | Pitch: -4.96 deg | Yaw: -0.98 deg
+[LIN-A]  X: +0.670 m/s^2 | Y: +0.430 m/s^2 | Z: +0.018 m/s^2
+[VEL]    X: +0.630 m/s   | Y: -0.140 m/s   | Z: +0.000 m/s
+[POS]    X: +0.431 m     | Y: -0.175 m     | Z: +0.000 m     | Path: 0.812 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 19.0 Hz | Bytes: 192805 | Pkts: 3707 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 2 B
+[ESP32]  Seq: 88 | State: [MOVING] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 24 FPS
+[ATT]    Roll: -0.46 deg | Pitch: -6.11 deg | Yaw: +1.71 deg
+[LIN-A]  X: +0.068 m/s^2 | Y: -0.182 m/s^2 | Z: +0.427 m/s^2
+[VEL]    X: +0.896 m/s   | Y: -0.290 m/s   | Z: +0.000 m/s
+[POS]    X: +1.154 m     | Y: -0.309 m     | Z: +0.000 m     | Path: 1.549 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 21.0 Hz | Bytes: 193856 | Pkts: 3728 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 109 | State: [MOVING] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 24 FPS
+[ATT]    Roll: +1.18 deg | Pitch: -7.87 deg | Yaw: -0.84 deg
+[LIN-A]  X: -0.303 m/s^2 | Y: -0.094 m/s^2 | Z: -0.149 m/s^2
+[VEL]    X: +1.497 m/s   | Y: -0.185 m/s   | Z: +0.000 m/s
+[POS]    X: +2.490 m     | Y: -0.518 m     | Z: +0.000 m     | Path: 2.904 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 194896 | Pkts: 3748 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 129 | State: [ZUPT] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 26 FPS
+[ATT]    Roll: +0.29 deg | Pitch: -7.27 deg | Yaw: -0.64 deg
+[LIN-A]  X: +0.021 m/s^2 | Y: +0.071 m/s^2 | Z: -0.010 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +2.962 m     | Y: -0.579 m     | Z: +0.000 m     | Path: 3.380 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 195936 | Pkts: 3768 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 149 | State: [MOVING] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 27 FPS
+[ATT]    Roll: -0.31 deg | Pitch: -7.71 deg | Yaw: -2.07 deg
+[LIN-A]  X: +0.010 m/s^2 | Y: -0.023 m/s^2 | Z: +0.444 m/s^2
+[VEL]    X: -0.005 m/s   | Y: +0.006 m/s   | Z: +0.000 m/s
+[POS]    X: +2.968 m     | Y: -0.582 m     | Z: +0.000 m     | Path: 3.390 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 196976 | Pkts: 3788 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 169 | State: [ZUPT|SW1] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.20 deg | Pitch: -9.79 deg | Yaw: -1.98 deg
+[LIN-A]  X: -0.009 m/s^2 | Y: +0.133 m/s^2 | Z: -0.017 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +2.966 m     | Y: -0.579 m     | Z: +0.000 m     | Path: 3.394 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 198016 | Pkts: 3808 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 189 | State: [PAUSED] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.91 deg | Pitch: -7.77 deg | Yaw: -1.59 deg
+[LIN-A]  X: -0.021 m/s^2 | Y: -0.042 m/s^2 | Z: -0.187 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +2.966 m     | Y: -0.579 m     | Z: +0.000 m     | Path: 3.394 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 199056 | Pkts: 3828 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 209 | State: [PAUSED] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: -1.66 deg | Pitch: -4.71 deg | Yaw: -6.30 deg
+[LIN-A]  X: -0.097 m/s^2 | Y: -0.072 m/s^2 | Z: +0.019 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +2.966 m     | Y: -0.579 m     | Z: +0.000 m     | Path: 3.394 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 200096 | Pkts: 3848 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 229 | State: [PAUSED] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +4.87 deg | Pitch: -5.79 deg | Yaw: -37.16 deg
+[LIN-A]  X: -0.265 m/s^2 | Y: +0.061 m/s^2 | Z: -0.366 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 201136 | Pkts: 3868 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 249 | State: [PAUSED] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.91 deg | Pitch: -7.70 deg | Yaw: -47.95 deg
+[LIN-A]  X: -0.551 m/s^2 | Y: -0.277 m/s^2 | Z: +0.373 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 202176 | Pkts: 3888 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 13 | State: [PAUSED] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: -4.33 deg | Pitch: -5.97 deg | Yaw: -62.30 deg
+[LIN-A]  X: +1.215 m/s^2 | Y: +0.231 m/s^2 | Z: +0.622 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 203216 | Pkts: 3908 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 33 | State: [PAUSED] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: -0.96 deg | Pitch: -7.73 deg | Yaw: -69.38 deg
+[LIN-A]  X: -0.162 m/s^2 | Y: +0.097 m/s^2 | Z: +0.184 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 20.0 Hz | Bytes: 204256 | Pkts: 3928 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 53 | State: [PAUSED] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +1.59 deg | Pitch: -7.14 deg | Yaw: -68.67 deg
+[LIN-A]  X: -0.191 m/s^2 | Y: -0.147 m/s^2 | Z: -0.205 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 8.0 Hz | Bytes: 204672 | Pkts: 3936 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 61 | State: [PAUSED] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +2.59 deg | Pitch: -6.90 deg | Yaw: -68.37 deg
+[LIN-A]  X: +0.014 m/s^2 | Y: +0.076 m/s^2 | Z: -0.263 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+
+====================== [STM32 WIRELESS NAV TELEMETRY] ======================
+[LINK]   Rate: 0.0 Hz | Bytes: 204672 | Pkts: 3936 | CRC: 0 | Ver: 0 | Gaps: 0
+[UART4]  HW Err: 0 (0x0) | Overflows: 0 | InBuf: 0 B
+[ESP32]  Seq: 61 | State: [PAUSED] | IMU: 200.0 Hz | dt: 5000 us [4886..5042]
+[CAL/UI] 1g-Norm: 14696 LSB | I2C Err: 0 | ST7789 UI: 25 FPS
+[ATT]    Roll: +2.59 deg | Pitch: -6.90 deg | Yaw: -68.37 deg
+[LIN-A]  X: +0.014 m/s^2 | Y: +0.076 m/s^2 | Z: -0.263 m/s^2
+[VEL]    X: +0.000 m/s   | Y: +0.000 m/s   | Z: +0.000 m/s
+[POS]    X: +0.000 m     | Y: +0.000 m     | Z: +0.000 m     | Path: 0.000 m
+============================================================================
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:204672 Pkts:3936 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:204672 Pkts:3936 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:204672 Pkts:3936 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:204672 Pkts:3936 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:204672 Pkts:3936 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:204672 Pkts:3936 CRC_Err:0 Ver_Err:0 HW_Err:0
+[WAIT] HC-05 Link: 0.0 Hz | Bytes:204672 Pkts:3936 CRC_Err:0 Ver_Err:0 HW_Err:0
+
+test 2 i walked same 400-420cm block restarted the system 1 time for calibration on my hand

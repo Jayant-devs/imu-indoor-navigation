@@ -1,0 +1,33 @@
+# STM32CubeIDE Build Outputs
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.list
+*.map
+*.hex
+*.bin
+*.srec
+
+# Arduino / ESP32 Build Artifacts
+build/
+*.partitions.bin
+*.bootloader.bin
+
+# Temporary Chart / Scratch / Duplicate Backup Folders
+.chart-data-*/
+mpu6050_001/
+
+# IDE & Editor Settings / OS Files
+*.code-workspace
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*.log
+st-link_gdbserver_log.txt

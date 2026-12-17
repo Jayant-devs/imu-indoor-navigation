@@ -1,0 +1,344 @@
+
+=======================================================
+   STM32F446RE Indoor Navigation RX & Processing Node   
+   Bluetooth: HC-05 Classic UART on UART4 (PA0/PA1)    
+   Wiring: PA0 (TX -> HC-05 RX) | PA1 (RX <- HC-05 TX)  
+   Baud: 38400 bps 8N1 | RingBuffer: 512 Bytes          
+   ST-Link Console: USART2 (PA2/PA3) @ 115200 bps       
+=======================================================
+[INFO] Mathematical MPU-6050 filter & calibration engine ready.
+[INFO] Initializing HC-05 Bluetooth UART on UART4 (A0 TX, A1 RX) @ 38400 bps...
+[INFO] HC-05 Bluetooth Receiver Initialized & Listening on UART4!
+[INFO] Transparent Test Active: Data from ESP32 -> HC-05 forwards to PC.
+[INFO] Press Nucleo Button B1 (Blue) to transmit test ping from STM32 to ESP32.
+
+
+[HC-05 DIAG] RX: 0 B | TX: 0 B | Overflows: 0 | UartErrors: 0 (Code:0x0) | InBuf: 0 B
+Ax:   2982 | Ay:   -676 | Az:  14378 | Gx:   -415 | Gy:     67 | Gz:    113 | Temp: 28.8 C
+Ax:   2950 | Ay:   -684 | Az:  14400 | Gx:   -415 | Gy:     55 | Gz:    117 | Temp: 28.8 C
+Ax:   2994 | Ay:   -680 | Az:  14370 | Gx:   -413 | Gy:     52 | Gz:    124 | Temp: 28.8 C
+Ax:   2956 | Ay:   -694 | Az:  14404 | Gx:   -421 | Gy:     59 | Gz:    116 | Temp: 28.8 C
+Ax:   2944 | Ay:   -714 | Az:  14396 | Gx:   -420 | Gy:     65 | Gz:    109 | Temp: 28.8 C
+Ax:   2942 | Ay:   -690 | Az:  14356 | Gx:   -416 | Gy:     50 | Gz:    117 | Temp: 28.8 C
+Ax:   3038 | Ay:   -700 | Az:  14416 | Gx:   -415 | Gy:     56 | Gz:    111 | Temp: 28.8 C
+Ax:   2914 | Ay:   -704 | Az:  14370 | Gx:   -412 | Gy:     74 | Gz:    116 | Temp: 28.8 C
+Ax:   2980 | Ay:   -642 | Az:  14436 | Gx:   -417 | Gy:     51 | Gz:    115 | Temp: 28.8 C
+Ax:   2920 | Ay:   -682 | Az:  14388 | Gx:   -420 | Gy:     60 | Gz:    123 | Temp: 28.8 C
+Ax:   3036 | Ay:   -698 | Az:  14442 | Gx:   -423 | Gy:     50 | Gz:    112 | Temp: 28.8 C
+Ax:   2880 | Ay:   -694 | Az:  14428 | Gx:   -409 | Gy:     52 | Gz:    125 | Temp: 28.8 C
+Ax:   2980 | Ay:   -646 | Az:  14432 | Gx:   -419 | Gy:     55 | Gz:    112 | Temp: 28.8 C
+Ax:   2982 | Ay:   -712 | Az:  14392 | Gx:   -415 | Gy:     58 | Gz:    119 | Temp: 28.8 C
+Ax:   2904 | Ay:   -710 | Az:  14430 | Gx:   -416 | Gy:     60 | Gz:    117 | Temp: 28.8 C
+Ax:   2968 | Ay:   -658 | Az:  14428 | Gx:   -427 | Gy:     59 | Gz:    114 | Temp: 28.8 C
+Ax:   3004 | Ay:   -668 | Az:  14400 | Gx:   -417 | Gy:     62 | Gz:    119 | Temp: 28.8 C
+Ax:   2952 | Ay:   -672 | Az:  14374 | Gx:   -421 | Gy:     53 | Gz:    114 | Temp: 28.8 C
+Ax:   2942 | Ay:   -694 | Az:  14480 | Gx:   -420 | Gy:     70 | Gz:    125 | Temp: 28.8 C
+Ax:   2964 | Ay:   -680 | Az:  14362 | Gx:   -417 | Gy:     59 | Gz:    105 | Temp: 28.8 C
+Ax:   2910 | Ay:   -688 | Az:  14388 | Gx:   -416 | Gy:     46 | Gz:    117 | Temp: 28.8 C
+Ax:   2948 | Ay:   -682 | Az:  14428 | Gx:   -418 | Gy:     63 | Gz:    111 | Temp: 28.8 C
+Ax:   3048 | Ay:   -696 | Az:  14394 | Gx:   -417 | Gy:     67 | Gz:    115 | Temp: 28.8 C
+Ax:   3002 | Ay:   -708 | Az:  14362 | Gx:   -420 | Gy:     66 | Gz:    111 | Temp: 28.8 C
+Ax:   2978 | Ay:   -708 | Az:  14380 | Gx:   -416 | Gy:     51 | Gz:    108 | Temp: 28.8 C
+Ax:   2978 | Ay:   -708 | Az:  14442 | Gx:   -411 | Gy:     56 | Gz:    121 | Temp: 28.8 C
+Ax:   2944 | Ay:   -672 | Az:  14380 | Gx:   -408 | Gy:     56 | Gz:    107 | Temp: 28.8 C
+Ax:   2924 | Ay:   -724 | Az:  14402 | Gx:   -410 | Gy:     63 | Gz:    123 | Temp: 28.8 C
+Ax:   3006 | Ay:   -700 | Az:  14396 | Gx:   -416 | Gy:     65 | Gz:    117 | Temp: 28.8 C
+Ax:   2930 | Ay:   -712 | Az:  14390 | Gx:   -418 | Gy:     60 | Gz:    112 | Temp: 28.8 C
+
+[HC-05 DIAG] RX: 2760 B | TX: 0 B | Overflows: 0 | UartErrors: 0 (Code:0x0) | InBuf: 0 B
+Ax:   3030 | Ay:   -688 | Az:  14470 | Gx:   -414 | Gy:     58 | Gz:    112 | Temp: 28.8 C
+Ax:   2934 | Ay:   -712 | Az:  14396 | Gx:   -413 | Gy:     55 | Gz:    110 | Temp: 28.8 C
+Ax:   2974 | Ay:   -684 | Az:  14356 | Gx:   -408 | Gy:     40 | Gz:    117 | Temp: 28.8 C
+Ax:   2948 | Ay:   -684 | Az:  14396 | Gx:   -415 | Gy:     70 | Gz:    116 | Temp: 28.8 C
+Ax:   2952 | Ay:   -636 | Az:  14412 | Gx:   -408 | Gy:     70 | Gz:    110 | Temp: 28.8 C
+Ax:   2984 | Ay:   -640 | Az:  14466 | Gx:   -418 | Gy:     50 | Gz:    118 | Temp: 28.8 C
+Ax:   2912 | Ay:   -708 | Az:  14384 | Gx:   -414 | Gy:     54 | Gz:    130 | Temp: 28.8 C
+Ax:   2964 | Ay:   -730 | Az:  14410 | Gx:   -412 | Gy:     63 | Gz:    116 | Temp: 28.8 C
+Ax:   2924 | Ay:   -690 | Az:  14366 | Gx:   -419 | Gy:     65 | Gz:    114 | Temp: 28.8 C
+Ax:   2924 | Ay:   -664 | Az:  14380 | Gx:   -425 | Gy:     61 | Gz:    113 | Temp: 28.8 C
+Ax:   2962 | Ay:   -674 | Az:  14398 | Gx:   -417 | Gy:     66 | Gz:    114 | Temp: 28.8 C
+Ax:   2960 | Ay:   -710 | Az:  14286 | Gx:   -414 | Gy:     77 | Gz:    115 | Temp: 28.8 C
+Ax:   3006 | Ay:   -684 | Az:  14364 | Gx:   -412 | Gy:     48 | Gz:    115 | Temp: 28.8 C
+Ax:   2898 | Ay:   -690 | Az:  14358 | Gx:   -414 | Gy:     58 | Gz:    114 | Temp: 28.8 C
+Ax:   2970 | Ay:   -636 | Az:  14382 | Gx:   -414 | Gy:     68 | Gz:    114 | Temp: 28.8 C
+Ax:   2976 | Ay:   -658 | Az:  14384 | Gx:   -412 | Gy:     75 | Gz:    113 | Temp: 28.8 C
+Ax:   3002 | Ay:   -678 | Az:  14340 | Gx:   -411 | Gy:     62 | Gz:    115 | Temp: 28.8 C
+Ax:   2910 | Ay:   -736 | Az:  14394 | Gx:   -427 | Gy:     60 | Gz:    115 | Temp: 28.8 C
+Ax:   2972 | Ay:   -704 | Az:  14480 | Gx:   -421 | Gy:     81 | Gz:    119 | Temp: 28.8 C
+Ax:   2992 | Ay:   -650 | Az:  14384 | Gx:   -413 | Gy:     46 | Gz:    112 | Temp: 28.8 C
+Ax:   2976 | Ay:   -670 | Az:  14352 | Gx:   -418 | Gy:     51 | Gz:    121 | Temp: 28.8 C
+Ax:   3008 | Ay:   -692 | Az:  14366 | Gx:   -418 | Gy:     56 | Gz:    124 | Temp: 28.8 C
+Ax:   2940 | Ay:   -654 | Az:  14388 | Gx:   -418 | Gy:     67 | Gz:    110 | Temp: 28.8 C
+Ax:   2820 | Ay:   -734 | Az:  14406 | Gx:   -419 | Gy:     61 | Gz:    125 | Temp: 28.8 C
+Ax:   3048 | Ay:   -662 | Az:  14410 | Gx:   -420 | Gy:     64 | Gz:    127 | Temp: 28.8 C
+Ax:   3054 | Ay:   -662 | Az:  14414 | Gx:   -411 | Gy:     73 | Gz:    102 | Temp: 28.8 C
+Ax:   2770 | Ay:   -752 | Az:  14392 | Gx:   -415 | Gy:     62 | Gz:    113 | Temp: 28.8 C
+Ax:   3012 | Ay:   -666 | Az:  14372 | Gx:   -421 | Gy:     63 | Gz:    113 | Temp: 28.8 C
+Ax:   3050 | Ay:   -656 | Az:  14396 | Gx:   -419 | Gy:     59 | Gz:    108 | Temp: 28.8 C
+Ax:   2834 | Ay:   -722 | Az:  14400 | Gx:   -425 | Gy:     62 | Gz:    106 | Temp: 28.8 C
+Ax:   2974 | Ay:   -684 | Az:  14380 | Gx:   -421 | Gy:     60 | Gz:    117 | Temp: 28.8 C
+Ax:   2910 | Ay:   -700 | Az:  14372 | Gx:   -414 | Gy:     61 | Gz:    119 | Temp: 28.8 C
+Ax:   2962 | Ay:   -704 | Az:  14348 | Gx:   -413 | Gy:     53 | Gz:    115 | Temp: 28.8 C
+Ax:   3070 | Ay:   -642 | Az:  14418 | Gx:   -412 | Gy:     63 | Gz:    120 | Temp: 28.8 C
+Ax:   2912 | Ay:   -720 | Az:  14324 | Gx:   -408 | Gy:     61 | Gz:    120 | Temp: 28.8 C
+Ax:   2846 | Ay:   -708 | Az:  14404 | Gx:   -417 | Gy:     46 | Gz:    124 | Temp: 28.9 C
+Ax:   3072 | Ay:   -648 | Az:  14378 | Gx:   -418 | Gy:     50 | Gz:    123 | Temp: 28.9 C
+Ax:   2922 | Ay:   -716 | Az:  14372 | Gx:   -411 | Gy:     62 | Gz:    114 | Temp: 28.8 C
+Ax:   2966 | Ay:   -704 | Az:  14422 | Gx:   -420 | Gy:     53 | Gz:    120 | Temp: 28.9 C
+Ax:   2928 | Ay:   -690 | Az:  14370 | Gx:   -420 | Gy:     62 | Gz:    116 | Temp: 28.9 C
+Ax:   2972 | Ay:   -684 | Az:  14372 | Gx:   -411 | Gy:     58 | Gz:    117 | Temp: 28.9 C
+Ax:   2936 | Ay:   -698 | Az:  14378 | Gx:   -417 | Gy:     50 | Gz:    115 | Temp: 28.9 C
+Ax:   2984 | Ay:   -700 | Az:  14370 | Gx:   -420 | Gy:     51 | Gz:    117 | Temp: 28.9 C
+Ax:   2964 | Ay:   -690 | Az:  14386 | Gx:   -411 | Gy:     59 | Gz:    114 | Temp: 28.9 C
+Ax:   2922 | Ay:   -652 | Az:  14398 | Gx:   -416 | Gy:     69 | Gz:    118 | Temp: 28.9 C
+Ax:   3004 | Ay:   -674 | Az:  14356 | Gx:   -414 | Gy:     67 | Gz:    119 | Temp: 28.9 C
+Ax:   2950 | Ay:   -690 | Az:  14402 | Gx:   -416 | Gy:     62 | Gz:    110 | Temp: 28.9 C
+Ax:   2966 | Ay:   -648 | Az:  14388 | Gx:   -414 | Gy:     66 | Gz:    105 | Temp: 28.9 C
+Ax:   2936 | Ay:   -646 | Az:  14362 | Gx:   -414 | Gy:     57 | Gz:    104 | Temp: 28.9 C
+Ax:   2962 | Ay:   -696 | Az:  14348 | Gx:   -416 | Gy:     61 | Gz:    120 | Temp: 28.9 C
+
+[HC-05 DIAG] RX: 7360 B | TX: 0 B | Overflows: 0 | UartErrors: 0 (Code:0x0) | InBuf: 0 B
+Ax:   2996 | Ay:   -680 | Az:  14394 | Gx:   -420 | Gy:     57 | Gz:    115 | Temp: 28.9 C
+Ax:   2968 | Ay:   -670 | Az:  14382 | Gx:   -412 | Gy:     61 | Gz:    114 | Temp: 28.9 C
+Ax:   2960 | Ay:   -678 | Az:  14422 | Gx:   -416 | Gy:     56 | Gz:    108 | Temp: 28.9 C
+Ax:   2932 | Ay:   -696 | Az:  14402 | Gx:   -414 | Gy:     60 | Gz:    117 | Temp: 28.9 C
+Ax:   2946 | Ay:   -664 | Az:  14440 | Gx:   -412 | Gy:     60 | Gz:    126 | Temp: 28.9 C
+Ax:   2936 | Ay:   -646 | Az:  14408 | Gx:   -415 | Gy:     52 | Gz:    117 | Temp: 28.9 C
+Ax:   2968 | Ay:   -684 | Az:  14386 | Gx:   -415 | Gy:     60 | Gz:    120 | Temp: 28.9 C
+Ax:   2940 | Ay:   -692 | Az:  14426 | Gx:   -418 | Gy:     59 | Gz:    114 | Temp: 28.9 C
+Ax:   2964 | Ay:   -694 | Az:  14454 | Gx:   -423 | Gy:     60 | Gz:    117 | Temp: 28.9 C
+Ax:   3000 | Ay:   -722 | Az:  14452 | Gx:   -419 | Gy:     57 | Gz:    119 | Temp: 28.9 C
+Ax:   2966 | Ay:   -642 | Az:  14404 | Gx:   -416 | Gy:     56 | Gz:    117 | Temp: 28.9 C
+Ax:   2998 | Ay:   -672 | Az:  14424 | Gx:   -417 | Gy:     59 | Gz:    117 | Temp: 28.9 C
+Ax:   2996 | Ay:   -674 | Az:  14424 | Gx:   -420 | Gy:     65 | Gz:    113 | Temp: 28.9 C
+Ax:   2996 | Ay:   -676 | Az:  14472 | Gx:   -418 | Gy:     59 | Gz:    117 | Temp: 28.9 C
+Ax:   2980 | Ay:   -678 | Az:  14440 | Gx:   -419 | Gy:     57 | Gz:    115 | Temp: 28.9 C
+Ax:   2942 | Ay:   -692 | Az:  14472 | Gx:   -416 | Gy:     62 | Gz:    110 | Temp: 28.9 C
+Ax:   2918 | Ay:   -690 | Az:  14492 | Gx:   -417 | Gy:     70 | Gz:    109 | Temp: 28.9 C
+Ax:   2962 | Ay:   -670 | Az:  14378 | Gx:   -411 | Gy:     66 | Gz:    118 | Temp: 28.9 C
+Ax:   3034 | Ay:   -698 | Az:  14398 | Gx:   -419 | Gy:     68 | Gz:    109 | Temp: 28.9 C
+Ax:   2964 | Ay:   -668 | Az:  14378 | Gx:   -418 | Gy:     42 | Gz:    119 | Temp: 28.9 C
+Ax:   2970 | Ay:   -732 | Az:  14394 | Gx:   -422 | Gy:     27 | Gz:    120 | Temp: 28.9 C
+Ax:   2966 | Ay:   -678 | Az:  14396 | Gx:   -418 | Gy:     66 | Gz:    114 | Temp: 28.9 C
+Ax:   2962 | Ay:   -716 | Az:  14356 | Gx:   -425 | Gy:     56 | Gz:    117 | Temp: 28.9 C
+Ax:   2944 | Ay:   -662 | Az:  14370 | Gx:   -415 | Gy:     43 | Gz:    110 | Temp: 28.9 C
+Ax:   2976 | Ay:   -680 | Az:  14412 | Gx:   -413 | Gy:     61 | Gz:    114 | Temp: 28.9 C
+Ax:   2914 | Ay:   -738 | Az:  14394 | Gx:   -421 | Gy:     43 | Gz:    111 | Temp: 28.9 C
+Ax:   2928 | Ay:   -706 | Az:  14418 | Gx:   -408 | Gy:     58 | Gz:    122 | Temp: 28.9 C
+Ax:   2990 | Ay:   -718 | Az:  14404 | Gx:   -418 | Gy:     65 | Gz:    114 | Temp: 28.9 C
+Ax:   3028 | Ay:   -648 | Az:  14376 | Gx:   -412 | Gy:     63 | Gz:    111 | Temp: 28.9 C
+Ax:   2944 | Ay:   -708 | Az:  14414 | Gx:   -414 | Gy:     63 | Gz:    113 | Temp: 28.9 C
+Ax:   2934 | Ay:   -712 | Az:  14448 | Gx:   -419 | Gy:     59 | Gz:    117 | Temp: 28.9 C
+Ax:   3020 | Ay:   -718 | Az:  14416 | Gx:   -423 | Gy:     57 | Gz:    115 | Temp: 28.9 C
+Ax:   3016 | Ay:   -654 | Az:  14338 | Gx:   -414 | Gy:     53 | Gz:    113 | Temp: 28.9 C
+Ax:   2922 | Ay:   -724 | Az:  14424 | Gx:   -422 | Gy:     51 | Gz:    120 | Temp: 28.9 C
+Ax:   2964 | Ay:   -740 | Az:  14390 | Gx:   -409 | Gy:     62 | Gz:    114 | Temp: 28.9 C
+Ax:   2944 | Ay:   -698 | Az:  14376 | Gx:   -427 | Gy:     59 | Gz:    110 | Temp: 28.9 C
+Ax:   2916 | Ay:   -660 | Az:  14420 | Gx:   -422 | Gy:     62 | Gz:    112 | Temp: 28.9 C
+Ax:   2962 | Ay:   -696 | Az:  14358 | Gx:   -417 | Gy:     58 | Gz:    117 | Temp: 28.9 C
+Ax:   2982 | Ay:   -706 | Az:  14394 | Gx:   -423 | Gy:     58 | Gz:    114 | Temp: 28.9 C
+Ax:   2938 | Ay:   -656 | Az:  14326 | Gx:   -417 | Gy:     55 | Gz:    122 | Temp: 28.9 C
+Ax:   2964 | Ay:   -716 | Az:  14380 | Gx:   -420 | Gy:     58 | Gz:    125 | Temp: 28.9 C
+Ax:   2988 | Ay:   -710 | Az:  14382 | Gx:   -419 | Gy:     66 | Gz:    118 | Temp: 28.9 C
+Ax:   2976 | Ay:   -658 | Az:  14358 | Gx:   -421 | Gy:     58 | Gz:    111 | Temp: 28.9 C
+Ax:   2926 | Ay:   -734 | Az:  14376 | Gx:   -414 | Gy:     64 | Gz:    120 | Temp: 28.9 C
+Ax:   3038 | Ay:   -610 | Az:  14390 | Gx:   -417 | Gy:     52 | Gz:    113 | Temp: 28.9 C
+Ax:   3018 | Ay:   -632 | Az:  14360 | Gx:   -409 | Gy:     58 | Gz:    122 | Temp: 28.9 C
+Ax:   2972 | Ay:   -700 | Az:  14374 | Gx:   -415 | Gy:     49 | Gz:    115 | Temp: 28.9 C
+Ax:   3018 | Ay:   -668 | Az:  14416 | Gx:   -417 | Gy:     59 | Gz:    118 | Temp: 28.9 C
+Ax:   2928 | Ay:   -652 | Az:  14448 | Gx:   -413 | Gy:     64 | Gz:    110 | Temp: 28.9 C
+Ax:   2896 | Ay:   -704 | Az:  14422 | Gx:   -411 | Gy:     49 | Gz:    107 | Temp: 28.9 C
+
+[HC-05 DIAG] RX: 11960 B | TX: 0 B | Overflows: 0 | UartErrors: 0 (Code:0x0) | InBuf: 0 B
+Ax:   3000 | Ay:   -746 | Az:  14360 | Gx:   -419 | Gy:     60 | Gz:    113 | Temp: 28.9 C
+Ax:   2972 | Ay:   -724 | Az:  14440 | Gx:   -412 | Gy:     59 | Gz:    113 | Temp: 28.9 C
+Ax:   2910 | Ay:   -674 | Az:  14446 | Gx:   -418 | Gy:     54 | Gz:    117 | Temp: 28.9 C
+Ax:   2968 | Ay:   -742 | Az:  14404 | Gx:   -420 | Gy:     65 | Gz:    113 | Temp: 28.9 C
+Ax:   2976 | Ay:   -692 | Az:  14360 | Gx:   -416 | Gy:     61 | Gz:    113 | Temp: 28.9 C
+Ax:   2972 | Ay:   -674 | Az:  14336 | Gx:   -415 | Gy:     48 | Gz:    122 | Temp: 28.9 C
+Ax:   3018 | Ay:   -684 | Az:  14348 | Gx:   -413 | Gy:     58 | Gz:    119 | Temp: 28.9 C
+Ax:   2902 | Ay:   -742 | Az:  14414 | Gx:   -419 | Gy:     62 | Gz:    126 | Temp: 29.0 C
+Ax:   3004 | Ay:   -670 | Az:  14402 | Gx:   -417 | Gy:     51 | Gz:    123 | Temp: 28.9 C
+
+SUCCESS!
+[INIT] Initializing Bluetooth Master... SUCCESS!
+[INIT] Searching and connecting to HC-05 on STM32...
+[BT] Connecting to HC-05 (00:00:13:01:AF:06)...
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0030,len:4876
+ho 0 tail 12 room 4
+load:0x40078000,len:16532
+load:0x40080400,len:3500
+entry 0x400805b4
+
+=======================================================
+   ESP32 -> STM32 Raw MPU-6050 Text Streamer           
+=======================================================
+ Target:         Sends raw Accel, Gyro & Temp to STM32
+ Rate:           10 Hz (every 100 ms)
+ HC-05 MAC:      00:00:13:01:AF:06 | PIN: 1234
+ Commands:       'u' = Toggle Units, 'p' = Toggle CSV Plotter
+=======================================================
+
+[INIT] Initializing MPU-6050... SUCCESS!
+[INIT] Initializing Bluetooth Master... SUCCESS!
+[INIT] Searching and connecting to HC-05 on STM32...
+[BT] Connecting to HC-05 (00:00:13:01:AF:06)...
+
+[BLUETOOTH] Connected to HC-05! Streaming IMU data to STM32...
+
+Ax:   2982 | Ay:   -676 | Az:  14378 | Gx:   -415 | Gy:     67 | Gz:    113 | Temp: 28.8 C
+Ax:   2950 | Ay:   -684 | Az:  14400 | Gx:   -415 | Gy:     55 | Gz:    117 | Temp: 28.8 C
+Ax:   2994 | Ay:   -680 | Az:  14370 | Gx:   -413 | Gy:     52 | Gz:    124 | Temp: 28.8 C
+Ax:   2956 | Ay:   -694 | Az:  14404 | Gx:   -421 | Gy:     59 | Gz:    116 | Temp: 28.8 C
+Ax:   2944 | Ay:   -714 | Az:  14396 | Gx:   -420 | Gy:     65 | Gz:    109 | Temp: 28.8 C
+Ax:   2942 | Ay:   -690 | Az:  14356 | Gx:   -416 | Gy:     50 | Gz:    117 | Temp: 28.8 C
+Ax:   3038 | Ay:   -700 | Az:  14416 | Gx:   -415 | Gy:     56 | Gz:    111 | Temp: 28.8 C
+Ax:   2914 | Ay:   -704 | Az:  14370 | Gx:   -412 | Gy:     74 | Gz:    116 | Temp: 28.8 C
+Ax:   2980 | Ay:   -642 | Az:  14436 | Gx:   -417 | Gy:     51 | Gz:    115 | Temp: 28.8 C
+Ax:   2920 | Ay:   -682 | Az:  14388 | Gx:   -420 | Gy:     60 | Gz:    123 | Temp: 28.8 C
+Ax:   3036 | Ay:   -698 | Az:  14442 | Gx:   -423 | Gy:     50 | Gz:    112 | Temp: 28.8 C
+Ax:   2880 | Ay:   -694 | Az:  14428 | Gx:   -409 | Gy:     52 | Gz:    125 | Temp: 28.8 C
+Ax:   2980 | Ay:   -646 | Az:  14432 | Gx:   -419 | Gy:     55 | Gz:    112 | Temp: 28.8 C
+Ax:   2982 | Ay:   -712 | Az:  14392 | Gx:   -415 | Gy:     58 | Gz:    119 | Temp: 28.8 C
+Ax:   2904 | Ay:   -710 | Az:  14430 | Gx:   -416 | Gy:     60 | Gz:    117 | Temp: 28.8 C
+Ax:   2968 | Ay:   -658 | Az:  14428 | Gx:   -427 | Gy:     59 | Gz:    114 | Temp: 28.8 C
+Ax:   3004 | Ay:   -668 | Az:  14400 | Gx:   -417 | Gy:     62 | Gz:    119 | Temp: 28.8 C
+Ax:   2952 | Ay:   -672 | Az:  14374 | Gx:   -421 | Gy:     53 | Gz:    114 | Temp: 28.8 C
+Ax:   2942 | Ay:   -694 | Az:  14480 | Gx:   -420 | Gy:     70 | Gz:    125 | Temp: 28.8 C
+Ax:   2964 | Ay:   -680 | Az:  14362 | Gx:   -417 | Gy:     59 | Gz:    105 | Temp: 28.8 C
+Ax:   2910 | Ay:   -688 | Az:  14388 | Gx:   -416 | Gy:     46 | Gz:    117 | Temp: 28.8 C
+Ax:   2948 | Ay:   -682 | Az:  14428 | Gx:   -418 | Gy:     63 | Gz:    111 | Temp: 28.8 C
+Ax:   3048 | Ay:   -696 | Az:  14394 | Gx:   -417 | Gy:     67 | Gz:    115 | Temp: 28.8 C
+Ax:   3002 | Ay:   -708 | Az:  14362 | Gx:   -420 | Gy:     66 | Gz:    111 | Temp: 28.8 C
+Ax:   2978 | Ay:   -708 | Az:  14380 | Gx:   -416 | Gy:     51 | Gz:    108 | Temp: 28.8 C
+Ax:   2978 | Ay:   -708 | Az:  14442 | Gx:   -411 | Gy:     56 | Gz:    121 | Temp: 28.8 C
+Ax:   2944 | Ay:   -672 | Az:  14380 | Gx:   -408 | Gy:     56 | Gz:    107 | Temp: 28.8 C
+Ax:   2924 | Ay:   -724 | Az:  14402 | Gx:   -410 | Gy:     63 | Gz:    123 | Temp: 28.8 C
+Ax:   3006 | Ay:   -700 | Az:  14396 | Gx:   -416 | Gy:     65 | Gz:    117 | Temp: 28.8 C
+Ax:   2930 | Ay:   -712 | Az:  14390 | Gx:   -418 | Gy:     60 | Gz:    112 | Temp: 28.8 C
+Ax:   3030 | Ay:   -688 | Az:  14470 | Gx:   -414 | Gy:     58 | Gz:    112 | Temp: 28.8 C
+Ax:   2934 | Ay:   -712 | Az:  14396 | Gx:   -413 | Gy:     55 | Gz:    110 | Temp: 28.8 C
+Ax:   2974 | Ay:   -684 | Az:  14356 | Gx:   -408 | Gy:     40 | Gz:    117 | Temp: 28.8 C
+Ax:   2948 | Ay:   -684 | Az:  14396 | Gx:   -415 | Gy:     70 | Gz:    116 | Temp: 28.8 C
+Ax:   2952 | Ay:   -636 | Az:  14412 | Gx:   -408 | Gy:     70 | Gz:    110 | Temp: 28.8 C
+Ax:   2984 | Ay:   -640 | Az:  14466 | Gx:   -418 | Gy:     50 | Gz:    118 | Temp: 28.8 C
+Ax:   2912 | Ay:   -708 | Az:  14384 | Gx:   -414 | Gy:     54 | Gz:    130 | Temp: 28.8 C
+Ax:   2964 | Ay:   -730 | Az:  14410 | Gx:   -412 | Gy:     63 | Gz:    116 | Temp: 28.8 C
+Ax:   2924 | Ay:   -690 | Az:  14366 | Gx:   -419 | Gy:     65 | Gz:    114 | Temp: 28.8 C
+Ax:   2924 | Ay:   -664 | Az:  14380 | Gx:   -425 | Gy:     61 | Gz:    113 | Temp: 28.8 C
+Ax:   2962 | Ay:   -674 | Az:  14398 | Gx:   -417 | Gy:     66 | Gz:    114 | Temp: 28.8 C
+Ax:   2960 | Ay:   -710 | Az:  14286 | Gx:   -414 | Gy:     77 | Gz:    115 | Temp: 28.8 C
+Ax:   3006 | Ay:   -684 | Az:  14364 | Gx:   -412 | Gy:     48 | Gz:    115 | Temp: 28.8 C
+Ax:   2898 | Ay:   -690 | Az:  14358 | Gx:   -414 | Gy:     58 | Gz:    114 | Temp: 28.8 C
+Ax:   2970 | Ay:   -636 | Az:  14382 | Gx:   -414 | Gy:     68 | Gz:    114 | Temp: 28.8 C
+Ax:   2976 | Ay:   -658 | Az:  14384 | Gx:   -412 | Gy:     75 | Gz:    113 | Temp: 28.8 C
+Ax:   3002 | Ay:   -678 | Az:  14340 | Gx:   -411 | Gy:     62 | Gz:    115 | Temp: 28.8 C
+Ax:   2910 | Ay:   -736 | Az:  14394 | Gx:   -427 | Gy:     60 | Gz:    115 | Temp: 28.8 C
+Ax:   2972 | Ay:   -704 | Az:  14480 | Gx:   -421 | Gy:     81 | Gz:    119 | Temp: 28.8 C
+Ax:   2992 | Ay:   -650 | Az:  14384 | Gx:   -413 | Gy:     46 | Gz:    112 | Temp: 28.8 C
+Ax:   2976 | Ay:   -670 | Az:  14352 | Gx:   -418 | Gy:     51 | Gz:    121 | Temp: 28.8 C
+Ax:   3008 | Ay:   -692 | Az:  14366 | Gx:   -418 | Gy:     56 | Gz:    124 | Temp: 28.8 C
+Ax:   2940 | Ay:   -654 | Az:  14388 | Gx:   -418 | Gy:     67 | Gz:    110 | Temp: 28.8 C
+Ax:   2820 | Ay:   -734 | Az:  14406 | Gx:   -419 | Gy:     61 | Gz:    125 | Temp: 28.8 C
+Ax:   3048 | Ay:   -662 | Az:  14410 | Gx:   -420 | Gy:     64 | Gz:    127 | Temp: 28.8 C
+Ax:   3054 | Ay:   -662 | Az:  14414 | Gx:   -411 | Gy:     73 | Gz:    102 | Temp: 28.8 C
+Ax:   2770 | Ay:   -752 | Az:  14392 | Gx:   -415 | Gy:     62 | Gz:    113 | Temp: 28.8 C
+Ax:   3012 | Ay:   -666 | Az:  14372 | Gx:   -421 | Gy:     63 | Gz:    113 | Temp: 28.8 C
+Ax:   3050 | Ay:   -656 | Az:  14396 | Gx:   -419 | Gy:     59 | Gz:    108 | Temp: 28.8 C
+Ax:   2834 | Ay:   -722 | Az:  14400 | Gx:   -425 | Gy:     62 | Gz:    106 | Temp: 28.8 C
+Ax:   2974 | Ay:   -684 | Az:  14380 | Gx:   -421 | Gy:     60 | Gz:    117 | Temp: 28.8 C
+Ax:   2910 | Ay:   -700 | Az:  14372 | Gx:   -414 | Gy:     61 | Gz:    119 | Temp: 28.8 C
+Ax:   2962 | Ay:   -704 | Az:  14348 | Gx:   -413 | Gy:     53 | Gz:    115 | Temp: 28.8 C
+Ax:   3070 | Ay:   -642 | Az:  14418 | Gx:   -412 | Gy:     63 | Gz:    120 | Temp: 28.8 C
+Ax:   2912 | Ay:   -720 | Az:  14324 | Gx:   -408 | Gy:     61 | Gz:    120 | Temp: 28.8 C
+Ax:   2846 | Ay:   -708 | Az:  14404 | Gx:   -417 | Gy:     46 | Gz:    124 | Temp: 28.9 C
+Ax:   3072 | Ay:   -648 | Az:  14378 | Gx:   -418 | Gy:     50 | Gz:    123 | Temp: 28.9 C
+Ax:   2922 | Ay:   -716 | Az:  14372 | Gx:   -411 | Gy:     62 | Gz:    114 | Temp: 28.8 C
+Ax:   2966 | Ay:   -704 | Az:  14422 | Gx:   -420 | Gy:     53 | Gz:    120 | Temp: 28.9 C
+Ax:   2928 | Ay:   -690 | Az:  14370 | Gx:   -420 | Gy:     62 | Gz:    116 | Temp: 28.9 C
+Ax:   2972 | Ay:   -684 | Az:  14372 | Gx:   -411 | Gy:     58 | Gz:    117 | Temp: 28.9 C
+Ax:   2936 | Ay:   -698 | Az:  14378 | Gx:   -417 | Gy:     50 | Gz:    115 | Temp: 28.9 C
+Ax:   2984 | Ay:   -700 | Az:  14370 | Gx:   -420 | Gy:     51 | Gz:    117 | Temp: 28.9 C
+Ax:   2964 | Ay:   -690 | Az:  14386 | Gx:   -411 | Gy:     59 | Gz:    114 | Temp: 28.9 C
+Ax:   2922 | Ay:   -652 | Az:  14398 | Gx:   -416 | Gy:     69 | Gz:    118 | Temp: 28.9 C
+Ax:   3004 | Ay:   -674 | Az:  14356 | Gx:   -414 | Gy:     67 | Gz:    119 | Temp: 28.9 C
+Ax:   2950 | Ay:   -690 | Az:  14402 | Gx:   -416 | Gy:     62 | Gz:    110 | Temp: 28.9 C
+Ax:   2966 | Ay:   -648 | Az:  14388 | Gx:   -414 | Gy:     66 | Gz:    105 | Temp: 28.9 C
+Ax:   2936 | Ay:   -646 | Az:  14362 | Gx:   -414 | Gy:     57 | Gz:    104 | Temp: 28.9 C
+Ax:   2962 | Ay:   -696 | Az:  14348 | Gx:   -416 | Gy:     61 | Gz:    120 | Temp: 28.9 C
+Ax:   2996 | Ay:   -680 | Az:  14394 | Gx:   -420 | Gy:     57 | Gz:    115 | Temp: 28.9 C
+Ax:   2968 | Ay:   -670 | Az:  14382 | Gx:   -412 | Gy:     61 | Gz:    114 | Temp: 28.9 C
+Ax:   2960 | Ay:   -678 | Az:  14422 | Gx:   -416 | Gy:     56 | Gz:    108 | Temp: 28.9 C
+Ax:   2932 | Ay:   -696 | Az:  14402 | Gx:   -414 | Gy:     60 | Gz:    117 | Temp: 28.9 C
+Ax:   2946 | Ay:   -664 | Az:  14440 | Gx:   -412 | Gy:     60 | Gz:    126 | Temp: 28.9 C
+Ax:   2936 | Ay:   -646 | Az:  14408 | Gx:   -415 | Gy:     52 | Gz:    117 | Temp: 28.9 C
+Ax:   2968 | Ay:   -684 | Az:  14386 | Gx:   -415 | Gy:     60 | Gz:    120 | Temp: 28.9 C
+Ax:   2940 | Ay:   -692 | Az:  14426 | Gx:   -418 | Gy:     59 | Gz:    114 | Temp: 28.9 C
+Ax:   2964 | Ay:   -694 | Az:  14454 | Gx:   -423 | Gy:     60 | Gz:    117 | Temp: 28.9 C
+Ax:   3000 | Ay:   -722 | Az:  14452 | Gx:   -419 | Gy:     57 | Gz:    119 | Temp: 28.9 C
+Ax:   2966 | Ay:   -642 | Az:  14404 | Gx:   -416 | Gy:     56 | Gz:    117 | Temp: 28.9 C
+Ax:   2998 | Ay:   -672 | Az:  14424 | Gx:   -417 | Gy:     59 | Gz:    117 | Temp: 28.9 C
+Ax:   2996 | Ay:   -674 | Az:  14424 | Gx:   -420 | Gy:     65 | Gz:    113 | Temp: 28.9 C
+Ax:   2996 | Ay:   -676 | Az:  14472 | Gx:   -418 | Gy:     59 | Gz:    117 | Temp: 28.9 C
+Ax:   2980 | Ay:   -678 | Az:  14440 | Gx:   -419 | Gy:     57 | Gz:    115 | Temp: 28.9 C
+Ax:   2942 | Ay:   -692 | Az:  14472 | Gx:   -416 | Gy:     62 | Gz:    110 | Temp: 28.9 C
+Ax:   2918 | Ay:   -690 | Az:  14492 | Gx:   -417 | Gy:     70 | Gz:    109 | Temp: 28.9 C
+Ax:   2962 | Ay:   -670 | Az:  14378 | Gx:   -411 | Gy:     66 | Gz:    118 | Temp: 28.9 C
+Ax:   3034 | Ay:   -698 | Az:  14398 | Gx:   -419 | Gy:     68 | Gz:    109 | Temp: 28.9 C
+Ax:   2964 | Ay:   -668 | Az:  14378 | Gx:   -418 | Gy:     42 | Gz:    119 | Temp: 28.9 C
+Ax:   2970 | Ay:   -732 | Az:  14394 | Gx:   -422 | Gy:     27 | Gz:    120 | Temp: 28.9 C
+Ax:   2966 | Ay:   -678 | Az:  14396 | Gx:   -418 | Gy:     66 | Gz:    114 | Temp: 28.9 C
+Ax:   2962 | Ay:   -716 | Az:  14356 | Gx:   -425 | Gy:     56 | Gz:    117 | Temp: 28.9 C
+Ax:   2944 | Ay:   -662 | Az:  14370 | Gx:   -415 | Gy:     43 | Gz:    110 | Temp: 28.9 C
+Ax:   2976 | Ay:   -680 | Az:  14412 | Gx:   -413 | Gy:     61 | Gz:    114 | Temp: 28.9 C
+Ax:   2914 | Ay:   -738 | Az:  14394 | Gx:   -421 | Gy:     43 | Gz:    111 | Temp: 28.9 C
+Ax:   2928 | Ay:   -706 | Az:  14418 | Gx:   -408 | Gy:     58 | Gz:    122 | Temp: 28.9 C
+Ax:   2990 | Ay:   -718 | Az:  14404 | Gx:   -418 | Gy:     65 | Gz:    114 | Temp: 28.9 C
+Ax:   3028 | Ay:   -648 | Az:  14376 | Gx:   -412 | Gy:     63 | Gz:    111 | Temp: 28.9 C
+Ax:   2944 | Ay:   -708 | Az:  14414 | Gx:   -414 | Gy:     63 | Gz:    113 | Temp: 28.9 C
+Ax:   2934 | Ay:   -712 | Az:  14448 | Gx:   -419 | Gy:     59 | Gz:    117 | Temp: 28.9 C
+Ax:   3020 | Ay:   -718 | Az:  14416 | Gx:   -423 | Gy:     57 | Gz:    115 | Temp: 28.9 C
+Ax:   3016 | Ay:   -654 | Az:  14338 | Gx:   -414 | Gy:     53 | Gz:    113 | Temp: 28.9 C
+Ax:   2922 | Ay:   -724 | Az:  14424 | Gx:   -422 | Gy:     51 | Gz:    120 | Temp: 28.9 C
+Ax:   2964 | Ay:   -740 | Az:  14390 | Gx:   -409 | Gy:     62 | Gz:    114 | Temp: 28.9 C
+Ax:   2944 | Ay:   -698 | Az:  14376 | Gx:   -427 | Gy:     59 | Gz:    110 | Temp: 28.9 C
+Ax:   2916 | Ay:   -660 | Az:  14420 | Gx:   -422 | Gy:     62 | Gz:    112 | Temp: 28.9 C
+Ax:   2962 | Ay:   -696 | Az:  14358 | Gx:   -417 | Gy:     58 | Gz:    117 | Temp: 28.9 C
+Ax:   2982 | Ay:   -706 | Az:  14394 | Gx:   -423 | Gy:     58 | Gz:    114 | Temp: 28.9 C
+Ax:   2938 | Ay:   -656 | Az:  14326 | Gx:   -417 | Gy:     55 | Gz:    122 | Temp: 28.9 C
+Ax:   2964 | Ay:   -716 | Az:  14380 | Gx:   -420 | Gy:     58 | Gz:    125 | Temp: 28.9 C
+Ax:   2988 | Ay:   -710 | Az:  14382 | Gx:   -419 | Gy:     66 | Gz:    118 | Temp: 28.9 C
+Ax:   2976 | Ay:   -658 | Az:  14358 | Gx:   -421 | Gy:     58 | Gz:    111 | Temp: 28.9 C
+Ax:   2926 | Ay:   -734 | Az:  14376 | Gx:   -414 | Gy:     64 | Gz:    120 | Temp: 28.9 C
+Ax:   3038 | Ay:   -610 | Az:  14390 | Gx:   -417 | Gy:     52 | Gz:    113 | Temp: 28.9 C
+Ax:   3018 | Ay:   -632 | Az:  14360 | Gx:   -409 | Gy:     58 | Gz:    122 | Temp: 28.9 C
+Ax:   2972 | Ay:   -700 | Az:  14374 | Gx:   -415 | Gy:     49 | Gz:    115 | Temp: 28.9 C
+Ax:   3018 | Ay:   -668 | Az:  14416 | Gx:   -417 | Gy:     59 | Gz:    118 | Temp: 28.9 C
+Ax:   2928 | Ay:   -652 | Az:  14448 | Gx:   -413 | Gy:     64 | Gz:    110 | Temp: 28.9 C
+Ax:   2896 | Ay:   -704 | Az:  14422 | Gx:   -411 | Gy:     49 | Gz:    107 | Temp: 28.9 C
+Ax:   3000 | Ay:   -746 | Az:  14360 | Gx:   -419 | Gy:     60 | Gz:    113 | Temp: 28.9 C
+Ax:   2972 | Ay:   -724 | Az:  14440 | Gx:   -412 | Gy:     59 | Gz:    113 | Temp: 28.9 C
+Ax:   2910 | Ay:   -674 | Az:  14446 | Gx:   -418 | Gy:     54 | Gz:    117 | Temp: 28.9 C
+Ax:   2968 | Ay:   -742 | Az:  14404 | Gx:   -420 | Gy:     65 | Gz:    113 | Temp: 28.9 C
+Ax:   2976 | Ay:   -692 | Az:  14360 | Gx:   -416 | Gy:     61 | Gz:    113 | Temp: 28.9 C
+Ax:   2972 | Ay:   -674 | Az:  14336 | Gx:   -415 | Gy:     48 | Gz:    122 | Temp: 28.9 C
+Ax:   3018 | Ay:   -684 | Az:  14348 | Gx:   -413 | Gy:     58 | Gz:    119 | Temp: 28.9 C
+Ax:   2902 | Ay:   -742 | Az:  14414 | Gx:   -419 | Gy:     62 | Gz:    126 | Temp: 29.0 C
+Ax:   3004 | Ay:   -670 | Az:  14402 | Gx:   -417 | Gy:     51 | Gz:    123 | Temp: 28.9 C
+Ax:   3072 | Ay:   -678 | Az:  14408 | Gx:   -421 | Gy:     59 | Gz:    111 | Temp: 29.0 C
+Ax:   2788 | Ay:   -696 | Az:  14448 | Gx:   -417 | Gy:     70 | Gz:    116 | Temp: 28.9 C
+Ax:   3018 | Ay:   -768 | Az:  14406 | Gx:   -417 | Gy:     60 | Gz:    124 | Temp: 29.0 C
+Ax:   3166 | Ay:   -626 | Az:  14386 | Gx:   -420 | Gy:     60 | Gz:    109 | Temp: 29.0 C
+Ax:   2952 | Ay:   -634 | Az:  14432 | Gx:   -421 | Gy:     55 | Gz:    114 | Temp: 29.0 C
+Ax:   2708 | Ay:   -810 | Az:  14458 | Gx:   -425 | Gy:     55 | Gz:    114 | Temp: 29.0 C
+Ax:   2894 | Ay:   -698 | Az:  14352 | Gx:   -420 | Gy:     64 | Gz:    110 | Temp: 29.0 C
+Ax:   3038 | Ay:   -648 | Az:  14412 | Gx:   -415 | Gy:     66 | Gz:    114 | Temp: 29.0 C
+Ax:   3028 | Ay:   -644 | Az:  14428 | Gx:   -410 | Gy:     54 | Gz:    108 | Temp: 29.0 C
+
+what do we observe?

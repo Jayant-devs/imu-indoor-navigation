@@ -1,0 +1,524 @@
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 50.0 Hz | Total Bytes: 53446 | Valid Pkts: 2969 | CRC Err: 0 | Resync: 0 | Gaps: 119
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 2 B
+[SENSOR] Seq: 15 | Status: [CALIB|STAT] | Roll: -1.35 deg | Pitch: -9.86 deg | Yaw: 2.06 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (ZUPT Active)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: -0.718 m     | Y: -0.311 m     | Z: 104.253 m     | 3D Path: 104.271 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 50.0 Hz | Total Bytes: 54346 | Valid Pkts: 3019 | CRC Err: 0 | Resync: 0 | Gaps: 119
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 2 B
+[SENSOR] Seq: 65 | Status: [CALIB|STAT] | Roll: -1.37 deg | Pitch: -9.77 deg | Yaw: 1.57 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (ZUPT Active)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: -0.718 m     | Y: -0.310 m     | Z: 104.252 m     | 3D Path: 104.272 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 50.0 Hz | Total Bytes: 55251 | Valid Pkts: 3069 | CRC Err: 0 | Resync: 0 | Gaps: 119
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 2 B
+[SENSOR] Seq: 115 | Status: [CALIB|STAT] | Roll: -1.08 deg | Pitch: -9.96 deg | Yaw: 1.18 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (ZUPT Active)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: -0.718 m     | Y: -0.310 m     | Z: 104.251 m     | 3D Path: 104.273 m
+==========================================================================
+
+=======================================================
+   STM32F446RE Indoor Navigation RX & Processing Node   
+   Bluetooth: HC-05 Classic UART on UART4 (PA0/PA1)    
+   Wiring: PA0 (TX -> HC-05 RX) | PA1 (RX <- HC-05 TX)  
+   Baud: 38400 bps 8N1 | RingBuffer: 512 Bytes          
+   ST-Link Console: USART2 (PA2/PA3) @ 115200 bps       
+=======================================================
+[INFO] Mathematical MPU-6050 filter & calibration engine ready.
+[INFO] Initializing HC-05 Bluetooth UART on UART4 (A0 TX, A1 RX) @ 38400 bps...
+[INFO] HC-05 Bluetooth Receiver Initialized & Listening on UART4!
+[INFO] 18-Byte NavPacket Parser & Dead-Reckoning Engine initialized.
+[INFO] Ready to receive 50 Hz binary telemetry stream from ESP32!
+[INFO] Press Button B1 (Blue) to Tare / Reset coordinates.
+
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 0.0 Hz | Total Bytes: 0 | Valid Pkts: 0 | CRC Err: 0 | Resync: 0 | Gaps: 0
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 0 B
+[SENSOR] Seq: 0 | Status: [UNCAL|MOVE] | Roll: 0.00 deg | Pitch: 0.00 deg | Yaw: 0.00 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (In Motion)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 0.0 Hz | Total Bytes: 0 | Valid Pkts: 0 | CRC Err: 0 | Resync: 0 | Gaps: 0
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 0 B
+[SENSOR] Seq: 0 | Status: [UNCAL|MOVE] | Roll: 0.00 deg | Pitch: 0.00 deg | Yaw: 0.00 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (In Motion)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 0.0 Hz | Total Bytes: 0 | Valid Pkts: 0 | CRC Err: 0 | Resync: 0 | Gaps: 0
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 0 B
+[SENSOR] Seq: 0 | Status: [UNCAL|MOVE] | Roll: 0.00 deg | Pitch: 0.00 deg | Yaw: 0.00 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (In Motion)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 0.0 Hz | Total Bytes: 0 | Valid Pkts: 0 | CRC Err: 0 | Resync: 0 | Gaps: 0
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 0 B
+[SENSOR] Seq: 0 | Status: [UNCAL|MOVE] | Roll: 0.00 deg | Pitch: 0.00 deg | Yaw: 0.00 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (In Motion)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 0.0 Hz | Total Bytes: 0 | Valid Pkts: 0 | CRC Err: 0 | Resync: 0 | Gaps: 0
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 0 B
+[SENSOR] Seq: 0 | Status: [UNCAL|MOVE] | Roll: 0.00 deg | Pitch: 0.00 deg | Yaw: 0.00 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (In Motion)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 0.0 Hz | Total Bytes: 0 | Valid Pkts: 0 | CRC Err: 0 | Resync: 0 | Gaps: 0
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 0 B
+[SENSOR] Seq: 0 | Status: [UNCAL|MOVE] | Roll: 0.00 deg | Pitch: 0.00 deg | Yaw: 0.00 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (In Motion)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 0.0 Hz | Total Bytes: 0 | Valid Pkts: 0 | CRC Err: 0 | Resync: 0 | Gaps: 0
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 0 B
+[SENSOR] Seq: 0 | Status: [UNCAL|MOVE] | Roll: 0.00 deg | Pitch: 0.00 deg | Yaw: 0.00 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (In Motion)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+[DATA GAP] Lost 216 frame(s) before Seq 226!
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 28.0 Hz | Total Bytes: 504 | Valid Pkts: 28 | CRC Err: 0 | Resync: 0 | Gaps: 216
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 0 B
+[SENSOR] Seq: 243 | Status: [CALIB|STAT] | Roll: -1.52 deg | Pitch: -10.62 deg | Yaw: -0.01 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (ZUPT Active)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 50.0 Hz | Total Bytes: 1404 | Valid Pkts: 78 | CRC Err: 0 | Resync: 0 | Gaps: 216
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 1 B
+[SENSOR] Seq: 37 | Status: [CALIB|STAT] | Roll: -1.48 deg | Pitch: -10.60 deg | Yaw: -0.03 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (ZUPT Active)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 50.0 Hz | Total Bytes: 2304 | Valid Pkts: 128 | CRC Err: 0 | Resync: 0 | Gaps: 216
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 1 B
+[SENSOR] Seq: 87 | Status: [CALIB|STAT] | Roll: -1.44 deg | Pitch: -10.64 deg | Yaw: -0.04 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (ZUPT Active)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 50.0 Hz | Total Bytes: 3204 | Valid Pkts: 178 | CRC Err: 0 | Resync: 0 | Gaps: 216
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 0 B
+[SENSOR] Seq: 137 | Status: [CALIB|STAT] | Roll: -1.49 deg | Pitch: -10.67 deg | Yaw: -0.04 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (ZUPT Active)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 50.0 Hz | Total Bytes: 4104 | Valid Pkts: 228 | CRC Err: 0 | Resync: 0 | Gaps: 216
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 1 B
+[SENSOR] Seq: 187 | Status: [CALIB|STAT] | Roll: -1.47 deg | Pitch: -10.63 deg | Yaw: -0.05 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (ZUPT Active)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 50.0 Hz | Total Bytes: 5004 | Valid Pkts: 278 | CRC Err: 0 | Resync: 0 | Gaps: 216
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 1 B
+[SENSOR] Seq: 237 | Status: [CALIB|STAT] | Roll: -1.47 deg | Pitch: -10.66 deg | Yaw: -0.05 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (ZUPT Active)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 50.0 Hz | Total Bytes: 5908 | Valid Pkts: 328 | CRC Err: 0 | Resync: 0 | Gaps: 216
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 2 B
+[SENSOR] Seq: 31 | Status: [CALIB|STAT] | Roll: -1.44 deg | Pitch: -10.57 deg | Yaw: -0.06 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (ZUPT Active)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 50.0 Hz | Total Bytes: 6804 | Valid Pkts: 378 | CRC Err: 0 | Resync: 0 | Gaps: 216
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 1 B
+[SENSOR] Seq: 81 | Status: [CALIB|STAT] | Roll: -1.48 deg | Pitch: -10.61 deg | Yaw: -0.06 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (ZUPT Active)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 50.0 Hz | Total Bytes: 7708 | Valid Pkts: 428 | CRC Err: 0 | Resync: 0 | Gaps: 216
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 2 B
+[SENSOR] Seq: 131 | Status: [CALIB|STAT] | Roll: -1.47 deg | Pitch: -10.61 deg | Yaw: -0.06 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (ZUPT Active)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 50.0 Hz | Total Bytes: 8608 | Valid Pkts: 478 | CRC Err: 0 | Resync: 0 | Gaps: 216
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 2 B
+[SENSOR] Seq: 181 | Status: [CALIB|STAT] | Roll: -1.46 deg | Pitch: -10.64 deg | Yaw: -0.07 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (ZUPT Active)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 50.0 Hz | Total Bytes: 9508 | Valid Pkts: 528 | CRC Err: 0 | Resync: 0 | Gaps: 216
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 2 B
+[SENSOR] Seq: 231 | Status: [CALIB|STAT] | Roll: -1.45 deg | Pitch: -10.60 deg | Yaw: -0.09 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (ZUPT Active)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 50.0 Hz | Total Bytes: 10408 | Valid Pkts: 578 | CRC Err: 0 | Resync: 0 | Gaps: 216
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 2 B
+[SENSOR] Seq: 25 | Status: [CALIB|STAT] | Roll: -1.51 deg | Pitch: -10.67 deg | Yaw: -0.08 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (ZUPT Active)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 50.0 Hz | Total Bytes: 11309 | Valid Pkts: 628 | CRC Err: 0 | Resync: 0 | Gaps: 216
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 1 B
+[SENSOR] Seq: 75 | Status: [CALIB|STAT] | Roll: -1.59 deg | Pitch: -10.59 deg | Yaw: -0.08 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (ZUPT Active)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 50.0 Hz | Total Bytes: 12209 | Valid Pkts: 678 | CRC Err: 0 | Resync: 0 | Gaps: 216
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 2 B
+[SENSOR] Seq: 125 | Status: [CALIB|STAT] | Roll: -1.47 deg | Pitch: -10.55 deg | Yaw: -0.12 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (ZUPT Active)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 50.0 Hz | Total Bytes: 13104 | Valid Pkts: 728 | CRC Err: 0 | Resync: 0 | Gaps: 216
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 1 B
+[SENSOR] Seq: 175 | Status: [CALIB|STAT] | Roll: -1.59 deg | Pitch: -10.61 deg | Yaw: -0.10 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (ZUPT Active)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 50.0 Hz | Total Bytes: 14004 | Valid Pkts: 778 | CRC Err: 0 | Resync: 0 | Gaps: 216
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 0 B
+[SENSOR] Seq: 225 | Status: [CALIB|STAT] | Roll: -1.53 deg | Pitch: -10.60 deg | Yaw: -0.12 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (ZUPT Active)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 50.0 Hz | Total Bytes: 14904 | Valid Pkts: 828 | CRC Err: 0 | Resync: 0 | Gaps: 216
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 2 B
+[SENSOR] Seq: 19 | Status: [CALIB|STAT] | Roll: -1.51 deg | Pitch: -10.60 deg | Yaw: -0.14 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (ZUPT Active)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 50.0 Hz | Total Bytes: 15809 | Valid Pkts: 878 | CRC Err: 0 | Resync: 0 | Gaps: 216
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 2 B
+[SENSOR] Seq: 69 | Status: [CALIB|STAT] | Roll: -1.49 deg | Pitch: -10.61 deg | Yaw: -0.15 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (ZUPT Active)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 50.0 Hz | Total Bytes: 16709 | Valid Pkts: 928 | CRC Err: 0 | Resync: 0 | Gaps: 216
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 2 B
+[SENSOR] Seq: 119 | Status: [CALIB|STAT] | Roll: -1.47 deg | Pitch: -10.60 deg | Yaw: -0.17 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (ZUPT Active)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 50.0 Hz | Total Bytes: 17610 | Valid Pkts: 978 | CRC Err: 0 | Resync: 0 | Gaps: 216
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 1 B
+[SENSOR] Seq: 169 | Status: [CALIB|STAT] | Roll: -1.44 deg | Pitch: -10.63 deg | Yaw: -0.18 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (ZUPT Active)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 50.0 Hz | Total Bytes: 18510 | Valid Pkts: 1028 | CRC Err: 0 | Resync: 0 | Gaps: 216
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 1 B
+[SENSOR] Seq: 219 | Status: [CALIB|STAT] | Roll: -1.55 deg | Pitch: -10.63 deg | Yaw: -0.18 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (ZUPT Active)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+====================== [STM32 INDOOR NAV TELEMETRY] ======================
+[COMM]   Rate: 50.0 Hz | Total Bytes: 19404 | Valid Pkts: 1078 | CRC Err: 0 | Resync: 0 | Gaps: 216
+[UART]   HW Errors: 0 (Code:0x0) | Overflows: 0 | InBuf: 0 B
+[SENSOR] Seq: 13 | Status: [CALIB|STAT] | Roll: -1.43 deg | Pitch: -10.61 deg | Yaw: -0.21 deg
+[ACCEL]  Lin X: 0.000 m/s^2 | Y: 0.000 m/s^2 | Z: 0.000 m/s^2 (ZUPT Active)
+[NAV]    Vel X: 0.000 m/s   | Y: 0.000 m/s   | Z: 0.000 m/s   (Integrating)
+[POS]    Pos X: 0.000 m     | Y: 0.000 m     | Z: 0.000 m     | 3D Path: 0.000 m
+==========================================================================
+
+
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 12010 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 59.9, 118.2 | A-Scale: 14762 LSB/g, -9.9%)
+[BT]  Link: CONNECTED | TX Rate: 50.0 Hz | Gen: 2884 | Sent: 2884 | Dropped: 119
+[AHRS] Roll:  -1.28 deg | Pitch:  -9.98 deg | Yaw:   2.04 deg (Relative Drift)
+[ACCEL] LinX:   -13 mm/s^2 | LinY:    +6 mm/s^2 | LinZ:   +24 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 12217 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 59.9, 118.2 | A-Scale: 14762 LSB/g, -9.9%)
+[BT]  Link: CONNECTED | TX Rate: 50.0 Hz | Gen: 2936 | Sent: 2935 | Dropped: 119
+[AHRS] Roll:  -1.43 deg | Pitch:  -9.90 deg | Yaw:   2.09 deg (Relative Drift)
+[ACCEL] LinX:   -18 mm/s^2 | LinY:    +6 mm/s^2 | LinZ:    -8 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 12424 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 59.9, 118.2 | A-Scale: 14762 LSB/g, -9.9%)
+[BT]  Link: CONNECTED | TX Rate: 50.0 Hz | Gen: 2987 | Sent: 2987 | Dropped: 119
+[AHRS] Roll:  -1.32 deg | Pitch:  -9.98 deg | Yaw:   1.58 deg (Relative Drift)
+[ACCEL] LinX:   +40 mm/s^2 | LinY:   -15 mm/s^2 | LinZ:   -83 mm/s^2 | Stat: NO (Motion)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 12631 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 59.9, 118.2 | A-Scale: 14762 LSB/g, -9.9%)
+[BT]  Link: CONNECTED | TX Rate: 50.0 Hz | Gen: 3039 | Sent: 3039 | Dropped: 119
+[AHRS] Roll:  -1.33 deg | Pitch:  -9.84 deg | Yaw:   1.24 deg (Relative Drift)
+[ACCEL] LinX:   +26 mm/s^2 | LinY:    +4 mm/s^2 | LinZ:   -90 mm/s^2 | Stat: NO (Motion)
+-----------------------------------------------------------------
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0030,len:4876
+ho 0 tail 12 room 4
+load:0x40078000,len:16532
+load:0x40080400,len:3500
+entry 0x400805b4
+
+=======================================================
+   ESP32 Indoor Navigation Dual-Core IMU & BT Node   
+=======================================================
+ Core 1: IMU & AHRS Task @ 200 Hz (5 ms period)
+ Core 0: Bluetooth SPP Task @ 50 Hz (20 ms period)
+ Packet: 18 Bytes Little-Endian with CRC-8 (Poly 0x07)
+ MPU6050: I2C (SDA 21, SCL 22 @ 400 kHz)
+ Button: GPIO 26 | Status LED: GPIO 14 | Trigger: GPIO 18
+ Target HC-05: 00:00:13:01:AF:06 | PIN: 1234
+=======================================================
+
+[INIT] Initializing MPU-6050 (±2g, ±250 dps, DLPF 98 Hz)... SUCCESS!
+[INIT] Initializing Bluetooth Classic SPP Master... SUCCESS!
+[INIT] All tasks launched. Calibrating gyroscope (keep stationary)...
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 0.0 Hz | Reads OK: 0 | I2C Err: 0 | Calib: IN_PROGRESS (G-Bias: 0.0, 0.0, 0.0 | A-Scale: 16384 LSB/g, +0.0%)
+[BT]  Link: CONNECTING | TX Rate: 0.0 Hz | Gen: 0 | Sent: 0 | Dropped: 0
+[AHRS] Roll:   0.00 deg | Pitch:   0.00 deg | Yaw:   0.00 deg (Relative Drift)
+[ACCEL] LinX:    +0 mm/s^2 | LinY:    +0 mm/s^2 | LinZ:    +0 mm/s^2 | Stat: NO (Motion)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 0.0 Hz | Reads OK: 0 | I2C Err: 0 | Calib: IN_PROGRESS (G-Bias: 0.0, 0.0, 0.0 | A-Scale: 16384 LSB/g, +0.0%)
+[BT]  Link: CONNECTING | TX Rate: 0.0 Hz | Gen: 0 | Sent: 0 | Dropped: 0
+[AHRS] Roll:   0.00 deg | Pitch:   0.00 deg | Yaw:   0.00 deg (Relative Drift)
+[ACCEL] LinX:    +0 mm/s^2 | LinY:    +0 mm/s^2 | LinZ:    +0 mm/s^2 | Stat: NO (Motion)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 0.0 Hz | Reads OK: 16 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 55.1, 120.6 | A-Scale: 14756 LSB/g, -9.9%)
+[BT]  Link: CONNECTING | TX Rate: 0.0 Hz | Gen: 4 | Sent: 0 | Dropped: 0
+[AHRS] Roll:  -1.50 deg | Pitch: -10.59 deg | Yaw:   0.00 deg (Relative Drift)
+[ACCEL] LinX:   -19 mm/s^2 | LinY:    +7 mm/s^2 | LinZ:    -2 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 201.0 Hz | Reads OK: 223 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 55.1, 120.6 | A-Scale: 14756 LSB/g, -9.9%)
+[BT]  Link: CONNECTING | TX Rate: 0.0 Hz | Gen: 10 | Sent: 0 | Dropped: 46
+[AHRS] Roll:  -1.41 deg | Pitch: -10.52 deg | Yaw:  -0.02 deg (Relative Drift)
+[ACCEL] LinX:   -18 mm/s^2 | LinY:    -2 mm/s^2 | LinZ:   +18 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 430 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 55.1, 120.6 | A-Scale: 14756 LSB/g, -9.9%)
+[BT]  Link: CONNECTING | TX Rate: 0.0 Hz | Gen: 10 | Sent: 0 | Dropped: 98
+[AHRS] Roll:  -1.46 deg | Pitch: -10.55 deg | Yaw:  -0.02 deg (Relative Drift)
+[ACCEL] LinX:    -5 mm/s^2 | LinY:    -1 mm/s^2 | LinZ:    +2 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 636 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 55.1, 120.6 | A-Scale: 14756 LSB/g, -9.9%)
+[BT]  Link: CONNECTING | TX Rate: 0.0 Hz | Gen: 10 | Sent: 0 | Dropped: 149
+[AHRS] Roll:  -1.46 deg | Pitch: -10.57 deg | Yaw:  -0.02 deg (Relative Drift)
+[ACCEL] LinX:   +16 mm/s^2 | LinY:   -13 mm/s^2 | LinZ:   +24 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 843 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 55.1, 120.6 | A-Scale: 14756 LSB/g, -9.9%)
+[BT]  Link: CONNECTING | TX Rate: 0.0 Hz | Gen: 10 | Sent: 0 | Dropped: 201
+[AHRS] Roll:  -1.49 deg | Pitch: -10.57 deg | Yaw:  -0.02 deg (Relative Drift)
+[ACCEL] LinX:   +12 mm/s^2 | LinY:   +17 mm/s^2 | LinZ:   +19 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 1050 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 55.1, 120.6 | A-Scale: 14756 LSB/g, -9.9%)
+[BT]  Link: CONNECTED | TX Rate: 0.2 Hz | Gen: 47 | Sent: 47 | Dropped: 216
+[AHRS] Roll:  -1.43 deg | Pitch: -10.55 deg | Yaw:  -0.03 deg (Relative Drift)
+[ACCEL] LinX:   -22 mm/s^2 | LinY:    +2 mm/s^2 | LinZ:    +2 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 1257 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 55.1, 120.6 | A-Scale: 14756 LSB/g, -9.9%)
+[BT]  Link: CONNECTED | TX Rate: 60.0 Hz | Gen: 98 | Sent: 98 | Dropped: 216
+[AHRS] Roll:  -1.47 deg | Pitch: -10.59 deg | Yaw:  -0.04 deg (Relative Drift)
+[ACCEL] LinX:   -23 mm/s^2 | LinY:    +6 mm/s^2 | LinZ:    +8 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 1464 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 55.1, 120.6 | A-Scale: 14756 LSB/g, -9.9%)
+[BT]  Link: CONNECTED | TX Rate: 50.0 Hz | Gen: 150 | Sent: 150 | Dropped: 216
+[AHRS] Roll:  -1.55 deg | Pitch: -10.60 deg | Yaw:  -0.02 deg (Relative Drift)
+[ACCEL] LinX:    -4 mm/s^2 | LinY:    +4 mm/s^2 | LinZ:    +0 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 1670 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 55.1, 120.6 | A-Scale: 14756 LSB/g, -9.9%)
+[BT]  Link: CONNECTED | TX Rate: 49.1 Hz | Gen: 202 | Sent: 202 | Dropped: 216
+[AHRS] Roll:  -1.42 deg | Pitch: -10.63 deg | Yaw:  -0.05 deg (Relative Drift)
+[ACCEL] LinX:   +10 mm/s^2 | LinY:   +35 mm/s^2 | LinZ:   +11 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 1877 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 55.1, 120.6 | A-Scale: 14756 LSB/g, -9.9%)
+[BT]  Link: CONNECTED | TX Rate: 50.9 Hz | Gen: 254 | Sent: 253 | Dropped: 216
+[AHRS] Roll:  -1.48 deg | Pitch: -10.59 deg | Yaw:  -0.05 deg (Relative Drift)
+[ACCEL] LinX:    +1 mm/s^2 | LinY:    -3 mm/s^2 | LinZ:   +14 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 2084 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 55.1, 120.6 | A-Scale: 14756 LSB/g, -9.9%)
+[BT]  Link: CONNECTED | TX Rate: 50.0 Hz | Gen: 305 | Sent: 305 | Dropped: 216
+[AHRS] Roll:  -1.51 deg | Pitch: -10.60 deg | Yaw:  -0.04 deg (Relative Drift)
+[ACCEL] LinX:    -6 mm/s^2 | LinY:   -33 mm/s^2 | LinZ:    -8 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 2291 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 55.1, 120.6 | A-Scale: 14756 LSB/g, -9.9%)
+[BT]  Link: CONNECTED | TX Rate: 50.0 Hz | Gen: 357 | Sent: 357 | Dropped: 216
+[AHRS] Roll:  -1.46 deg | Pitch: -10.63 deg | Yaw:  -0.06 deg (Relative Drift)
+[ACCEL] LinX:    -6 mm/s^2 | LinY:    -1 mm/s^2 | LinZ:    -2 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 2498 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 55.1, 120.6 | A-Scale: 14756 LSB/g, -9.9%)
+[BT]  Link: CONNECTED | TX Rate: 50.0 Hz | Gen: 409 | Sent: 409 | Dropped: 216
+[AHRS] Roll:  -1.47 deg | Pitch: -10.53 deg | Yaw:  -0.06 deg (Relative Drift)
+[ACCEL] LinX:    +2 mm/s^2 | LinY:    -6 mm/s^2 | LinZ:   +14 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 2704 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 55.1, 120.6 | A-Scale: 14756 LSB/g, -9.9%)
+[BT]  Link: CONNECTED | TX Rate: 50.0 Hz | Gen: 460 | Sent: 460 | Dropped: 216
+[AHRS] Roll:  -1.43 deg | Pitch: -10.59 deg | Yaw:  -0.08 deg (Relative Drift)
+[ACCEL] LinX:   -25 mm/s^2 | LinY:    +8 mm/s^2 | LinZ:    +7 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 2911 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 55.1, 120.6 | A-Scale: 14756 LSB/g, -9.9%)
+[BT]  Link: CONNECTED | TX Rate: 50.0 Hz | Gen: 512 | Sent: 512 | Dropped: 216
+[AHRS] Roll:  -1.48 deg | Pitch: -10.59 deg | Yaw:  -0.07 deg (Relative Drift)
+[ACCEL] LinX:   -24 mm/s^2 | LinY:    +9 mm/s^2 | LinZ:   -10 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 3118 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 55.1, 120.6 | A-Scale: 14756 LSB/g, -9.9%)
+[BT]  Link: CONNECTED | TX Rate: 50.0 Hz | Gen: 564 | Sent: 564 | Dropped: 216
+[AHRS] Roll:  -1.46 deg | Pitch: -10.67 deg | Yaw:  -0.09 deg (Relative Drift)
+[ACCEL] LinX:    -5 mm/s^2 | LinY:   +20 mm/s^2 | LinZ:   +35 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 3325 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 55.1, 120.6 | A-Scale: 14756 LSB/g, -9.9%)
+[BT]  Link: CONNECTED | TX Rate: 50.0 Hz | Gen: 615 | Sent: 615 | Dropped: 216
+[AHRS] Roll:  -1.45 deg | Pitch: -10.58 deg | Yaw:  -0.11 deg (Relative Drift)
+[ACCEL] LinX:    +0 mm/s^2 | LinY:   +23 mm/s^2 | LinZ:   +34 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 3532 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 55.1, 120.6 | A-Scale: 14756 LSB/g, -9.9%)
+[BT]  Link: CONNECTED | TX Rate: 50.0 Hz | Gen: 667 | Sent: 667 | Dropped: 216
+[AHRS] Roll:  -1.43 deg | Pitch: -10.60 deg | Yaw:  -0.12 deg (Relative Drift)
+[ACCEL] LinX:    -4 mm/s^2 | LinY:    -1 mm/s^2 | LinZ:   -27 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 3738 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 55.1, 120.6 | A-Scale: 14756 LSB/g, -9.9%)
+[BT]  Link: CONNECTED | TX Rate: 50.0 Hz | Gen: 719 | Sent: 719 | Dropped: 216
+[AHRS] Roll:  -1.46 deg | Pitch: -10.60 deg | Yaw:  -0.12 deg (Relative Drift)
+[ACCEL] LinX:    -6 mm/s^2 | LinY:    -2 mm/s^2 | LinZ:   -10 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 3945 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 55.1, 120.6 | A-Scale: 14756 LSB/g, -9.9%)
+[BT]  Link: CONNECTED | TX Rate: 50.0 Hz | Gen: 771 | Sent: 770 | Dropped: 216
+[AHRS] Roll:  -1.46 deg | Pitch: -10.56 deg | Yaw:  -0.13 deg (Relative Drift)
+[ACCEL] LinX:    -5 mm/s^2 | LinY:   +22 mm/s^2 | LinZ:   +21 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 4152 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 55.1, 120.6 | A-Scale: 14756 LSB/g, -9.9%)
+[BT]  Link: CONNECTED | TX Rate: 50.0 Hz | Gen: 822 | Sent: 822 | Dropped: 216
+[AHRS] Roll:  -1.50 deg | Pitch: -10.59 deg | Yaw:  -0.14 deg (Relative Drift)
+[ACCEL] LinX:   -15 mm/s^2 | LinY:   -11 mm/s^2 | LinZ:   -22 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 4359 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 55.1, 120.6 | A-Scale: 14756 LSB/g, -9.9%)
+[BT]  Link: CONNECTED | TX Rate: 50.0 Hz | Gen: 874 | Sent: 874 | Dropped: 216
+[AHRS] Roll:  -1.42 deg | Pitch: -10.65 deg | Yaw:  -0.16 deg (Relative Drift)
+[ACCEL] LinX:    -3 mm/s^2 | LinY:   +15 mm/s^2 | LinZ:   +12 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 4566 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 55.1, 120.6 | A-Scale: 14756 LSB/g, -9.9%)
+[BT]  Link: CONNECTED | TX Rate: 50.0 Hz | Gen: 926 | Sent: 926 | Dropped: 216
+[AHRS] Roll:  -1.51 deg | Pitch: -10.58 deg | Yaw:  -0.16 deg (Relative Drift)
+[ACCEL] LinX:    +8 mm/s^2 | LinY:    +9 mm/s^2 | LinZ:   +27 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 4772 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 55.1, 120.6 | A-Scale: 14756 LSB/g, -9.9%)
+[BT]  Link: CONNECTED | TX Rate: 50.0 Hz | Gen: 977 | Sent: 977 | Dropped: 216
+[AHRS] Roll:  -1.44 deg | Pitch: -10.63 deg | Yaw:  -0.18 deg (Relative Drift)
+[ACCEL] LinX:    -1 mm/s^2 | LinY:    +0 mm/s^2 | LinZ:   +25 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 4979 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 55.1, 120.6 | A-Scale: 14756 LSB/g, -9.9%)
+[BT]  Link: CONNECTED | TX Rate: 50.0 Hz | Gen: 1029 | Sent: 1029 | Dropped: 216
+[AHRS] Roll:  -1.52 deg | Pitch: -10.56 deg | Yaw:  -0.19 deg (Relative Drift)
+[ACCEL] LinX:    +5 mm/s^2 | LinY:   -11 mm/s^2 | LinZ:   +43 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
+-------------------- [ESP32 IMU SENSOR NODE] --------------------
+[IMU] Rate: 200.0 Hz | Reads OK: 5186 | I2C Err: 0 | Calib: COMPLETE (G-Bias: -420.8, 55.1, 120.6 | A-Scale: 14756 LSB/g, -9.9%)
+[BT]  Link: CONNECTED | TX Rate: 50.0 Hz | Gen: 1081 | Sent: 1081 | Dropped: 216
+[AHRS] Roll:  -1.51 deg | Pitch: -10.55 deg | Yaw:  -0.20 deg (Relative Drift)
+[ACCEL] LinX:    +5 mm/s^2 | LinY:   -25 mm/s^2 | LinZ:   +18 mm/s^2 | Stat: YES (ZUPT Active)
+-----------------------------------------------------------------
